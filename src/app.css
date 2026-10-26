@@ -1,0 +1,69 @@
+/* app.css — global resets and design tokens */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* ── Palette ── */
+  --bg:           #F8F8F8;
+  --bg-light:     #F8F8F8;   /* warm white for content sections */
+  --bg-mid:       #F8F8F8;   /* slightly warmer for contrast */
+
+  --text:         #000000;
+  --text-dark:    #000000;
+  --text-muted:   rgba(0, 0, 0, 0.5);
+
+  --gold:         #EEC400;
+  --dark-gold:    #EEC400;
+  --accent-yellow:#EEC400;
+  
+  --accent-orange:#e87d3e;
+  --accent-red:   #d63031;
+
+  /* ── Typography ── */
+  --font-display: 'Inter Variable', 'Inter', sans-serif;
+  --font-body:    'Inter Variable', 'Inter', sans-serif;
+
+  /* ── Spacing scale ── */
+  --space-xs:   0.4rem;
+  --space-sm:   0.8rem;
+  --space-md:   1.6rem;
+  --space-lg:   3.2rem;
+  --space-xl:   6rem;
+}
+
+html {
+  font-size: 14px;  
+  overscroll-behavior: none; /* Prevent bounce at top/bottom */
+  -webkit-overflow-scrolling: touch; /* Smooth scrolling for iOS */
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  overflow-x: clip;  /* Hidden overflow effect, with sticky compatibility */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: rgba(245, 200, 66, 0.35);
+  color: var(--text-dark);
+}
+
+/* ── suppress MapLibre controls ── */
+.maplibregl-ctrl-bottom-right,
+.maplibregl-ctrl-bottom-left,
+.maplibregl-ctrl-top-right,
+.maplibregl-ctrl-top-left,
+.maplibregl-ctrl-attrib {
+  display: none !important;
+}
+
+/* ── smooth transitions between light and dark sections ── */
+section {
+  transition: background-color 0.3s ease;
+}

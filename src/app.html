@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ca">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%sveltekit.assets%/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- ══════════════════════════════════════════════════════════════════
+         SHARING / LINK-PREVIEW METADATA
+    ══════════════════════════════════════════════════════════════════ -->
+    <title>La Barcelona que bull: històries de lluita contra la calor</title>
+    <meta
+      name="description"
+      content="Pot l’urbanisme discriminar? A Barcelona, la calor no es reparteix per igual, i hi ha alguns barris que pateixen més els estius extrems."
+    />
+    <link rel="canonical" href="https://www.laciutatquebull.com/" />
+
+    <!-- ── Open Graph metadata ─────
+         og:image must be an ABSOLUTE https URL (relative paths silently fail)
+         and a JPEG, with declared width/height, which lets a crawler reserve layout before it
+         fetches the file. -->
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="La Barcelona que bull: històries de lluita contra la calor" />
+    <meta property="og:locale" content="ca_ES" />
+    <meta property="og:url" content="https://www.laciutatquebull.com/" />
+    <meta property="og:title" content="La Barcelona que bull: històries de lluita contra la calor" />
+    <meta
+      property="og:description"
+      content="Pot l’urbanisme discriminar? A Barcelona, la calor no es reparteix per igual, i hi ha alguns barris que pateixen més els estius extrems."
+    />
+    <meta property="og:image" content="https://www.laciutatquebull.com/cover_01.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Portada de l’article, sobre un mapa de Barcelona: el retrat d’una veïna entre flors blanques i una vista de terrats amb el cel i els edificis tenyits de taronja per la calor."
+    />
+
+    <!-- ── X / Twitter — only `card` really matters; without it the image
+         renders as a small square thumbnail. X falls back to Open Graph for
+         title, description and image. -->
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- ── Article metadata (aggregators, read-later services) ──────────── -->
+    <meta property="article:published_time" content="2026-09-14T09:00:00+02:00" />
+    <meta
+      property="article:author"
+      content="Alicia Fàbregas, Serena Iordache, Diego Arredondo &amp; Grecia Romanoa"
+    />
+    <meta property="article:section" content="Urbanisme i medi ambient" />
+    <meta property="article:tag" content="Barcelona" />
+    <meta property="article:tag" content="calor extrema" />
+    <meta property="article:tag" content="urbanisme" />
+    <meta property="article:tag" content="vulnerabilitat" />
+    <meta property="article:tag" content="canvi climàtic" />
+
+    <!-- ── JSON-LD: how Google Discover / News and read-later services
+         (Pocket, Instapaper) parse the piece. `publisher` is deliberately
+         absent — the work is self-published. Note that without it the page
+         will not qualify for some Google news rich results. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "La Barcelona que bull: històries de lluita contra la calor",
+        "description": "Pot l’urbanisme discriminar? A Barcelona, la calor no es reparteix per igual, i hi ha alguns barris que pateixen més els estius extrems.",
+        "image": "https://www.laciutatquebull.com/cover_01.jpg",
+        "url": "https://www.laciutatquebull.com/",
+        "mainEntityOfPage": "https://www.laciutatquebull.com/",
+        "datePublished": "2026-09-14T09:00:00+02:00",
+        "inLanguage": "ca",
+        "author": [
+          { "@type": "Person", "name": "Alicia Fàbregas" },
+          { "@type": "Person", "name": "Serena Iordache" },
+          { "@type": "Person", "name": "Diego Arredondo" },
+          { "@type": "Person", "name": "Grecia Romanoa" }
+        ]
+      }
+    </script>
+
+    <!-- MapLibre GL CSS — self-hosted. Keep static/maplibre-gl.css in step with
+         the installed package on upgrade; it is a byte-for-byte copy of
+         node_modules/maplibre-gl/dist/maplibre-gl.css (4.7.1). -->
+    <link rel="stylesheet" href="%sveltekit.assets%/maplibre-gl.css" />
+
+    <!-- Inter is self-hosted too, imported in +layout.svelte via
+         @fontsource-variable/inter. No webfont CDN, so no reader IP leaves the
+         origin for type. The only third party the page still contacts at
+         runtime is the CARTO basemap (see src/lib/ivacMap.js). -->
+
+    %sveltekit.head%
+  </head>
+  <body data-sveltekit-preload-data="hover">
+    <div style="display: contents">%sveltekit.body%</div>
+  </body>
+</html>

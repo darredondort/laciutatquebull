@@ -1,0 +1,53 @@
+# ─── DEPENDENCIES ─────────────────────────────────────────────────────────────
+node_modules/
+
+# ─── SVELTEKIT BUILD OUTPUT ───────────────────────────────────────────────────
+# Generated on every build, no commit
+.svelte-kit/
+build/
+
+# ─── NETLIFY BUILD OUTPUT ─────────────────────────────────────────────────────
+.netlify/
+
+# ─── ENVIRONMENT VARIABLES ────────────────────────────────────────────────────
+# SITE_PASSWORD set externally in the Netlify dashboard
+.env
+.env.*
+!.env.example
+
+# ─── EDITOR / OS JUNK ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.local
+static/media/**/.DS_Store
+
+# ─── PROJECT-SPECIFIC ─────────────────────────────────────────────────────────
+# Working notes, superseded files and raw source downloads.
+# The raw sources are excluded on purpose: they total well over 100 MB and are
+# re-downloadable from the portals listed in datasets/DICCIONARI-DE-DADES.md.
+guide.md
+archive/
+
+# ─── MEDIA FILES ─────────────────────────────────────────────────────────
+static/media
+
+# Deployment script for the production host — operational, not part of the
+# published project.
+deploy-bunny.sh
+
+# ─── PADRÓ SCRAPE PIPELINE ────────────────────────────────────────────────────
+# The scripts, documentation and FINAL outputs under notebooks/scrape_bcn/ are
+# published, so the país de naixement layer can be traced and reproduced.
+# Excluded from it: installed packages, the raw intermediate extractions, and
+# the render snapshots used for visual QA during the build.
+notebooks/scrape_bcn/node_modules/
+notebooks/scrape_bcn/out/rank_sec_paisos_raw.json
+notebooks/scrape_bcn/out/rank_sec_nac_raw.json
+notebooks/scrape_bcn/out/sections_birthplace6_2026.json
+notebooks/scrape_bcn/out/*.png
+
+# Superseded by METHODOLOGY.md, which covers the same ground in full.
+notebooks/scrape_bcn/METHODOLOGY-plain.md
+
+# ─── CLAUDE CODE ─────────────────────────────────────────────────────────
+.claude

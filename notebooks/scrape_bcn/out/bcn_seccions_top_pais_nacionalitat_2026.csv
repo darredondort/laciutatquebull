@@ -1,0 +1,1069 @@
+seccio_censal,cusec,districte,barri,poblacio_total,top_pais_nacionalitat,top_pais_nac_persones,top_pais_nac_pct_seccio,top_pais_naix,naix_eq_nacionalitat
+1001,0801901001,Ciutat Vella,el Raval,1422,Índia,90,6.33,Índia,True
+1002,0801901002,Ciutat Vella,el Raval,1410,Bangladesh,84,5.96,Bangladesh,True
+1003,0801901003,Ciutat Vella,el Raval,3829,Pakistan,236,6.16,Pakistan,True
+1004,0801901004,Ciutat Vella,el Raval,3094,Bangladesh,199,6.43,Pakistan,False
+1005,0801901005,Ciutat Vella,el Raval,2582,Pakistan,237,9.18,Pakistan,True
+1006,0801901006,Ciutat Vella,el Raval,1843,Pakistan,125,6.78,Pakistan,True
+1007,0801901007,Ciutat Vella,el Raval,2211,Pakistan,343,15.51,Pakistan,True
+1008,0801901008,Ciutat Vella,el Raval,3402,Pakistan,485,14.26,Pakistan,True
+1009,0801901009,Ciutat Vella,el Raval,2388,Pakistan,235,9.84,Pakistan,True
+1010,0801901010,Ciutat Vella,el Raval,2663,Bangladesh,320,12.02,Pakistan,False
+1011,0801901011,Ciutat Vella,el Raval,3772,Bangladesh,282,7.48,Pakistan,False
+1012,0801901012,Ciutat Vella,el Raval,2138,Filipines,202,9.45,Filipines,True
+1013,0801901013,Ciutat Vella,el Raval,1471,Filipines,186,12.64,Filipines,True
+1014,0801901014,Ciutat Vella,el Raval,1773,Filipines,266,15.0,Filipines,True
+1015,0801901015,Ciutat Vella,el Raval,2629,Filipines,421,16.01,Filipines,True
+1016,0801901016,Ciutat Vella,el Raval,2172,Filipines,442,20.35,Filipines,True
+1017,0801901017,Ciutat Vella,el Raval,2805,Filipines,514,18.32,Espanya,False
+1018,0801901018,Ciutat Vella,el Raval,1633,Filipines,177,10.84,Filipines,True
+1019,0801901019,Ciutat Vella,el Raval,3079,Bangladesh,250,8.12,Filipines,False
+1020,0801901020,Ciutat Vella,el Raval,2268,Itàlia,142,6.26,Filipines,False
+1021,0801901021,Ciutat Vella,el Raval,2257,Filipines,152,6.73,Filipines,True
+1022,0801901022,Ciutat Vella,el Barri Gòtic,1440,Itàlia,107,7.43,Argentina,False
+1023,0801901023,Ciutat Vella,el Barri Gòtic,2295,Itàlia,168,7.32,Argentina,False
+1025,0801901025,Ciutat Vella,el Barri Gòtic,1483,Itàlia,118,7.96,Argentina,False
+1026,0801901026,Ciutat Vella,el Barri Gòtic,12585,Itàlia,122,0.97,Pakistan,False
+1027,0801901027,Ciutat Vella,el Barri Gòtic,1620,Itàlia,102,6.3,Pakistan,False
+1028,0801901028,Ciutat Vella,el Barri Gòtic,2023,Itàlia,178,8.8,Argentina,False
+1029,0801901029,Ciutat Vella,el Barri Gòtic,1522,Itàlia,110,7.23,Argentina,False
+1030,0801901030,Ciutat Vella,el Barri Gòtic,2541,Filipines,152,5.98,Filipines,True
+1031,0801901031,Ciutat Vella,el Barri Gòtic,1787,Itàlia,125,6.99,Pakistan,False
+1032,0801901032,Ciutat Vella,la Barceloneta,1746,Itàlia,176,10.08,Argentina,False
+1033,0801901033,Ciutat Vella,la Barceloneta,1083,Itàlia,101,9.33,Argentina,False
+1034,0801901034,Ciutat Vella,la Barceloneta,995,Itàlia,117,11.76,Argentina,False
+1035,0801901035,Ciutat Vella,la Barceloneta,1151,Itàlia,117,10.17,Argentina,False
+1036,0801901036,Ciutat Vella,la Barceloneta,1147,Itàlia,65,5.67,Itàlia,True
+1037,0801901037,Ciutat Vella,la Barceloneta,1303,Itàlia,91,6.98,Itàlia,True
+1038,0801901038,Ciutat Vella,la Barceloneta,1427,Itàlia,141,9.88,Argentina,False
+1039,0801901039,Ciutat Vella,la Barceloneta,1343,Itàlia,91,6.78,Argentina,False
+1040,0801901040,Ciutat Vella,la Barceloneta,1076,Itàlia,90,8.36,Argentina,False
+1041,0801901041,Ciutat Vella,la Barceloneta,1543,Itàlia,160,10.37,Itàlia,True
+1042,0801901042,Ciutat Vella,la Barceloneta,1843,Itàlia,109,5.91,Argentina,False
+1043,0801901043,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1797,Itàlia,115,6.4,Argentina,False
+1044,0801901044,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1412,Itàlia,108,7.65,Argentina,False
+1045,0801901045,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",2054,Itàlia,234,11.39,Argentina,False
+1046,0801901046,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1918,Itàlia,153,7.98,Argentina,False
+1047,0801901047,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1779,Itàlia,158,8.88,Argentina,False
+1048,0801901048,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",2263,Itàlia,175,7.73,Argentina,False
+1049,0801901049,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1468,Itàlia,116,7.9,Argentina,False
+1050,0801901050,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1590,Itàlia,106,6.67,Filipines,False
+1051,0801901051,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1824,Itàlia,122,6.69,Pakistan,False
+1052,0801901052,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",2410,Itàlia,180,7.47,Itàlia,True
+1053,0801901053,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1848,Itàlia,108,5.84,"Marroc, el",False
+1054,0801901054,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1234,Itàlia,95,7.7,Argentina,False
+1055,0801901055,Ciutat Vella,"Sant Pere, Santa Caterina i la Ribera",1381,Itàlia,85,6.15,Argentina,False
+2001,0801902001,Eixample,el Fort Pienc,1344,Xina,140,10.42,Xina,True
+2002,0801902002,Eixample,el Fort Pienc,5277,Xina,149,2.82,Xina,True
+2003,0801902003,Eixample,el Fort Pienc,1116,Itàlia,44,3.94,Colòmbia,False
+2004,0801902004,Eixample,el Fort Pienc,1493,Itàlia,99,6.63,Argentina,False
+2005,0801902005,Eixample,el Fort Pienc,4044,Itàlia,107,2.65,Argentina,False
+2006,0801902006,Eixample,el Fort Pienc,1629,Xina,108,6.63,Xina,True
+2007,0801902007,Eixample,el Fort Pienc,1283,Itàlia,90,7.01,Argentina,False
+2008,0801902008,Eixample,el Fort Pienc,1944,Itàlia,104,5.35,Argentina,False
+2009,0801902009,Eixample,el Fort Pienc,1717,Itàlia,108,6.29,Argentina,False
+2010,0801902010,Eixample,el Fort Pienc,1223,Itàlia,73,5.97,Argentina,False
+2011,0801902011,Eixample,el Fort Pienc,1110,Itàlia,65,5.86,Argentina,False
+2012,0801902012,Eixample,el Fort Pienc,1571,Itàlia,98,6.24,Argentina,False
+2013,0801902013,Eixample,el Fort Pienc,1367,Itàlia,97,7.1,Argentina,False
+2014,0801902014,Eixample,el Fort Pienc,1388,Itàlia,121,8.72,Argentina,False
+2015,0801902015,Eixample,el Fort Pienc,1662,Itàlia,111,6.68,Argentina,False
+2016,0801902016,Eixample,el Fort Pienc,1965,Itàlia,125,6.36,Argentina,False
+2017,0801902017,Eixample,el Fort Pienc,1978,Xina,99,5.01,Argentina,False
+2018,0801902018,Eixample,el Fort Pienc,1851,Itàlia,67,3.62,Argentina,False
+2019,0801902019,Eixample,el Fort Pienc,1986,Itàlia,107,5.39,Argentina,False
+2020,0801902020,Eixample,el Fort Pienc,1712,Itàlia,121,7.07,Argentina,False
+2021,0801902021,Eixample,la Sagrada Família,1511,Itàlia,100,6.62,Argentina,False
+2022,0801902022,Eixample,la Sagrada Família,1316,Itàlia,60,4.56,Colòmbia,False
+2023,0801902023,Eixample,la Sagrada Família,1013,Itàlia,37,3.65,Argentina,False
+2024,0801902024,Eixample,la Sagrada Família,1218,Itàlia,82,6.73,Argentina,False
+2025,0801902025,Eixample,la Sagrada Família,1198,Xina,58,4.84,Argentina,False
+2026,0801902026,Eixample,la Sagrada Família,2097,Itàlia,81,3.86,Veneçuela,False
+2027,0801902027,Eixample,la Sagrada Família,2073,Itàlia,96,4.63,Perú,False
+2028,0801902028,Eixample,la Sagrada Família,2065,Itàlia,108,5.23,Argentina,False
+2029,0801902029,Eixample,la Sagrada Família,1296,Itàlia,49,3.78,Argentina,False
+2030,0801902030,Eixample,la Sagrada Família,1455,Itàlia,84,5.77,Veneçuela,False
+2031,0801902031,Eixample,la Sagrada Família,1039,Itàlia,49,4.72,Xina,False
+2032,0801902032,Eixample,la Sagrada Família,1246,Itàlia,64,5.14,Argentina,False
+2033,0801902033,Eixample,la Sagrada Família,1224,Itàlia,56,4.58,Argentina,False
+2034,0801902034,Eixample,la Sagrada Família,1201,Itàlia,58,4.83,Argentina,False
+2035,0801902035,Eixample,la Sagrada Família,1362,Xina,55,4.04,Argentina,False
+2036,0801902036,Eixample,la Sagrada Família,1206,Itàlia,61,5.06,Veneçuela,False
+2037,0801902037,Eixample,la Sagrada Família,1191,Itàlia,45,3.78,Veneçuela,False
+2038,0801902038,Eixample,la Sagrada Família,1541,Itàlia,47,3.05,Argentina,False
+2039,0801902039,Eixample,la Sagrada Família,1910,Itàlia,136,7.12,Argentina,False
+2040,0801902040,Eixample,la Sagrada Família,1781,Itàlia,91,5.11,Colòmbia,False
+2041,0801902041,Eixample,la Sagrada Família,1715,Itàlia,100,5.83,Argentina,False
+2042,0801902042,Eixample,la Sagrada Família,1675,Itàlia,75,4.48,Argentina,False
+2043,0801902043,Eixample,la Sagrada Família,1536,Itàlia,48,3.12,Veneçuela,False
+2044,0801902044,Eixample,la Sagrada Família,1312,Itàlia,61,4.65,Perú,False
+2045,0801902045,Eixample,la Sagrada Família,1214,Itàlia,55,4.53,Argentina,False
+2046,0801902046,Eixample,la Sagrada Família,1978,Itàlia,81,4.1,Colòmbia,False
+2047,0801902047,Eixample,la Sagrada Família,1901,Itàlia,92,4.84,Argentina,False
+2048,0801902048,Eixample,la Sagrada Família,1412,Itàlia,93,6.59,Argentina,False
+2049,0801902049,Eixample,la Sagrada Família,2119,Itàlia,153,7.22,Argentina,False
+2050,0801902050,Eixample,la Sagrada Família,1701,Itàlia,92,5.41,Argentina,False
+2051,0801902051,Eixample,la Sagrada Família,1906,Itàlia,136,7.14,Argentina,False
+2052,0801902052,Eixample,la Sagrada Família,1834,Itàlia,92,5.02,Colòmbia,False
+2053,0801902053,Eixample,la Sagrada Família,1920,Itàlia,100,5.21,Argentina,False
+2054,0801902054,Eixample,la Sagrada Família,2019,Itàlia,108,5.35,Argentina,False
+2055,0801902055,Eixample,la Dreta de l'Eixample,1789,Itàlia,100,5.59,Argentina,False
+2056,0801902056,Eixample,la Dreta de l'Eixample,1623,Itàlia,124,7.64,Argentina,False
+2057,0801902057,Eixample,la Dreta de l'Eixample,1272,Itàlia,57,4.48,Argentina,False
+2058,0801902058,Eixample,la Dreta de l'Eixample,1435,Itàlia,64,4.46,Argentina,False
+2059,0801902059,Eixample,la Dreta de l'Eixample,1705,Itàlia,73,4.28,Argentina,False
+2060,0801902060,Eixample,la Dreta de l'Eixample,1765,Itàlia,83,4.7,Argentina,False
+2061,0801902061,Eixample,la Dreta de l'Eixample,1384,Itàlia,97,7.01,Argentina,False
+2062,0801902062,Eixample,la Dreta de l'Eixample,1608,Itàlia,95,5.91,Argentina,False
+2063,0801902063,Eixample,la Dreta de l'Eixample,1241,França,55,4.43,França,True
+2064,0801902064,Eixample,la Dreta de l'Eixample,1373,Itàlia,79,5.75,Itàlia,True
+2065,0801902065,Eixample,la Dreta de l'Eixample,1949,Itàlia,108,5.54,Argentina,False
+2066,0801902066,Eixample,la Dreta de l'Eixample,1803,Itàlia,84,4.66,Argentina,False
+2067,0801902067,Eixample,la Dreta de l'Eixample,1714,Itàlia,106,6.18,Argentina,False
+2068,0801902068,Eixample,la Dreta de l'Eixample,1720,Itàlia,133,7.73,Argentina,False
+2069,0801902069,Eixample,la Dreta de l'Eixample,1372,Itàlia,66,4.81,Argentina,False
+2070,0801902070,Eixample,la Dreta de l'Eixample,1248,Itàlia,66,5.29,Argentina,False
+2071,0801902071,Eixample,la Dreta de l'Eixample,1694,Itàlia,98,5.79,Argentina,False
+2072,0801902072,Eixample,la Dreta de l'Eixample,1261,Itàlia,47,3.73,Argentina,False
+2073,0801902073,Eixample,la Dreta de l'Eixample,1798,Itàlia,100,5.56,Argentina,False
+2074,0801902074,Eixample,la Dreta de l'Eixample,1259,Itàlia,57,4.53,Argentina,False
+2075,0801902075,Eixample,la Dreta de l'Eixample,1210,Itàlia,105,8.68,Itàlia,True
+2076,0801902076,Eixample,la Dreta de l'Eixample,1592,Itàlia,90,5.65,Argentina,False
+2077,0801902077,Eixample,la Dreta de l'Eixample,1841,Itàlia,115,6.25,Itàlia,True
+2078,0801902078,Eixample,la Dreta de l'Eixample,1380,Itàlia,81,5.87,Argentina,False
+2079,0801902079,Eixample,la Dreta de l'Eixample,1478,Itàlia,65,4.4,"Estats Units, els",False
+2080,0801902080,Eixample,la Dreta de l'Eixample,1654,"Estats Units, els",71,4.29,"Estats Units, els",True
+2081,0801902081,Eixample,la Dreta de l'Eixample,2268,Itàlia,101,4.45,"Estats Units, els",False
+2082,0801902082,Eixample,la Dreta de l'Eixample,998,Itàlia,59,5.91,Argentina,False
+2083,0801902083,Eixample,la Dreta de l'Eixample,1996,Itàlia,116,5.81,Argentina,False
+2084,0801902084,Eixample,l'Antiga Esquerra de l'Eixample,2105,Itàlia,129,6.13,Argentina,False
+2085,0801902085,Eixample,l'Antiga Esquerra de l'Eixample,1444,Itàlia,76,5.26,Argentina,False
+2086,0801902086,Eixample,l'Antiga Esquerra de l'Eixample,1428,Itàlia,62,4.34,Argentina,False
+2087,0801902087,Eixample,l'Antiga Esquerra de l'Eixample,1447,Itàlia,56,3.87,Argentina,False
+2088,0801902088,Eixample,l'Antiga Esquerra de l'Eixample,1744,Itàlia,97,5.56,Argentina,False
+2089,0801902089,Eixample,l'Antiga Esquerra de l'Eixample,1847,Itàlia,118,6.39,Argentina,False
+2090,0801902090,Eixample,l'Antiga Esquerra de l'Eixample,1786,Itàlia,86,4.82,Argentina,False
+2091,0801902091,Eixample,l'Antiga Esquerra de l'Eixample,1853,Itàlia,120,6.48,Argentina,False
+2092,0801902092,Eixample,l'Antiga Esquerra de l'Eixample,1799,Itàlia,112,6.23,Argentina,False
+2093,0801902093,Eixample,l'Antiga Esquerra de l'Eixample,1716,Itàlia,107,6.24,Argentina,False
+2094,0801902094,Eixample,l'Antiga Esquerra de l'Eixample,1525,Itàlia,91,5.97,Argentina,False
+2095,0801902095,Eixample,l'Antiga Esquerra de l'Eixample,1512,Itàlia,72,4.76,Argentina,False
+2096,0801902096,Eixample,l'Antiga Esquerra de l'Eixample,1432,Itàlia,88,6.15,Colòmbia,False
+2097,0801902097,Eixample,l'Antiga Esquerra de l'Eixample,1143,Itàlia,58,5.07,Argentina,False
+2098,0801902098,Eixample,l'Antiga Esquerra de l'Eixample,1529,Itàlia,88,5.76,Argentina,False
+2099,0801902099,Eixample,l'Antiga Esquerra de l'Eixample,1532,Itàlia,76,4.96,Argentina,False
+2100,0801902100,Eixample,l'Antiga Esquerra de l'Eixample,1412,Itàlia,51,3.61,Argentina,False
+2101,0801902101,Eixample,l'Antiga Esquerra de l'Eixample,2248,Itàlia,110,4.89,Veneçuela,False
+2102,0801902102,Eixample,l'Antiga Esquerra de l'Eixample,1385,Itàlia,44,3.18,Argentina,False
+2103,0801902103,Eixample,l'Antiga Esquerra de l'Eixample,1695,Itàlia,111,6.55,Argentina,False
+2104,0801902104,Eixample,l'Antiga Esquerra de l'Eixample,1170,Itàlia,39,3.33,Argentina,False
+2105,0801902105,Eixample,l'Antiga Esquerra de l'Eixample,2195,Itàlia,120,5.47,Argentina,False
+2106,0801902106,Eixample,l'Antiga Esquerra de l'Eixample,1429,Itàlia,75,5.25,Argentina,False
+2107,0801902107,Eixample,l'Antiga Esquerra de l'Eixample,1632,França,59,3.62,Argentina,False
+2108,0801902108,Eixample,l'Antiga Esquerra de l'Eixample,1657,Itàlia,50,3.02,Argentina,False
+2109,0801902109,Eixample,l'Antiga Esquerra de l'Eixample,2229,Itàlia,78,3.5,Argentina,False
+2110,0801902110,Eixample,la Nova Esquerra de l'Eixample,2018,Itàlia,70,3.47,Colòmbia,False
+2111,0801902111,Eixample,la Nova Esquerra de l'Eixample,1974,Itàlia,107,5.42,Argentina,False
+2112,0801902112,Eixample,la Nova Esquerra de l'Eixample,1261,Itàlia,42,3.33,Argentina,False
+2113,0801902113,Eixample,la Nova Esquerra de l'Eixample,2260,Itàlia,75,3.32,Veneçuela,False
+2114,0801902114,Eixample,la Nova Esquerra de l'Eixample,1623,Itàlia,48,2.96,Colòmbia,False
+2115,0801902115,Eixample,la Nova Esquerra de l'Eixample,1507,Xina,67,4.45,Argentina,False
+2116,0801902116,Eixample,la Nova Esquerra de l'Eixample,1001,Itàlia,27,2.7,Veneçuela,False
+2117,0801902117,Eixample,la Nova Esquerra de l'Eixample,1223,Itàlia,52,4.25,Perú,False
+2118,0801902118,Eixample,la Nova Esquerra de l'Eixample,1445,Itàlia,45,3.11,Colòmbia,False
+2119,0801902119,Eixample,la Nova Esquerra de l'Eixample,1298,Itàlia,39,3.0,Perú,False
+2120,0801902120,Eixample,la Nova Esquerra de l'Eixample,1185,Itàlia,39,3.29,Argentina,False
+2121,0801902121,Eixample,la Nova Esquerra de l'Eixample,1273,Xina,53,4.16,Argentina,False
+2122,0801902122,Eixample,la Nova Esquerra de l'Eixample,1102,Itàlia,40,3.63,Perú,False
+2123,0801902123,Eixample,la Nova Esquerra de l'Eixample,1142,Itàlia,52,4.55,Argentina,False
+2124,0801902124,Eixample,la Nova Esquerra de l'Eixample,1148,Itàlia,46,4.01,Argentina,False
+2125,0801902125,Eixample,la Nova Esquerra de l'Eixample,1689,Itàlia,55,3.26,Perú,False
+2126,0801902126,Eixample,la Nova Esquerra de l'Eixample,1470,Itàlia,38,2.59,Argentina,False
+2127,0801902127,Eixample,la Nova Esquerra de l'Eixample,1222,Itàlia,67,5.48,Argentina,False
+2128,0801902128,Eixample,la Nova Esquerra de l'Eixample,1342,Itàlia,74,5.51,Argentina,False
+2129,0801902129,Eixample,la Nova Esquerra de l'Eixample,1577,Itàlia,57,3.61,Argentina,False
+2130,0801902130,Eixample,la Nova Esquerra de l'Eixample,1070,Xina,20,1.87,Xina,True
+2131,0801902131,Eixample,la Nova Esquerra de l'Eixample,1179,Itàlia,37,3.14,Colòmbia,False
+2132,0801902132,Eixample,la Nova Esquerra de l'Eixample,1036,Itàlia,33,3.19,Argentina,False
+2133,0801902133,Eixample,la Nova Esquerra de l'Eixample,874,Xina,22,2.52,Colòmbia,False
+2134,0801902134,Eixample,la Nova Esquerra de l'Eixample,1513,Itàlia,71,4.69,Argentina,False
+2135,0801902135,Eixample,la Nova Esquerra de l'Eixample,2078,Itàlia,116,5.58,Argentina,False
+2136,0801902136,Eixample,la Nova Esquerra de l'Eixample,892,Xina,35,3.92,Xina,True
+2137,0801902137,Eixample,la Nova Esquerra de l'Eixample,1501,Itàlia,57,3.8,Argentina,False
+2138,0801902138,Eixample,la Nova Esquerra de l'Eixample,1979,Itàlia,76,3.84,Argentina,False
+2139,0801902139,Eixample,la Nova Esquerra de l'Eixample,1741,Itàlia,115,6.61,Argentina,False
+2140,0801902140,Eixample,la Nova Esquerra de l'Eixample,1902,Itàlia,80,4.21,Argentina,False
+2141,0801902141,Eixample,la Nova Esquerra de l'Eixample,1229,Xina,51,4.15,Xina,True
+2142,0801902142,Eixample,la Nova Esquerra de l'Eixample,1978,Itàlia,79,3.99,Argentina,False
+2143,0801902143,Eixample,la Nova Esquerra de l'Eixample,1591,Itàlia,88,5.53,Argentina,False
+2144,0801902144,Eixample,la Nova Esquerra de l'Eixample,1561,Itàlia,76,4.87,Argentina,False
+2145,0801902145,Eixample,la Nova Esquerra de l'Eixample,1326,Itàlia,66,4.98,Argentina,False
+2146,0801902146,Eixample,la Nova Esquerra de l'Eixample,1267,Itàlia,49,3.87,Argentina,False
+2147,0801902147,Eixample,la Nova Esquerra de l'Eixample,2133,Itàlia,82,3.84,Argentina,False
+2148,0801902148,Eixample,la Nova Esquerra de l'Eixample,1599,Itàlia,78,4.88,Argentina,False
+2149,0801902149,Eixample,la Nova Esquerra de l'Eixample,1869,Itàlia,75,4.01,Argentina,False
+2150,0801902150,Eixample,Sant Antoni,1503,Itàlia,61,4.06,Argentina,False
+2151,0801902151,Eixample,Sant Antoni,1543,Itàlia,77,4.99,Argentina,False
+2152,0801902152,Eixample,Sant Antoni,1248,Itàlia,52,4.17,Argentina,False
+2153,0801902153,Eixample,Sant Antoni,1407,Xina,53,3.77,Xina,True
+2154,0801902154,Eixample,Sant Antoni,1035,Itàlia,57,5.51,Argentina,False
+2155,0801902155,Eixample,Sant Antoni,1814,Itàlia,47,2.59,Filipines,False
+2156,0801902156,Eixample,Sant Antoni,1316,Itàlia,56,4.26,Argentina,False
+2157,0801902157,Eixample,Sant Antoni,1284,Filipines,41,3.19,Filipines,True
+2158,0801902158,Eixample,Sant Antoni,1676,Itàlia,79,4.71,Filipines,False
+2159,0801902159,Eixample,Sant Antoni,1966,Itàlia,72,3.66,Argentina,False
+2160,0801902160,Eixample,Sant Antoni,2081,Itàlia,97,4.66,Argentina,False
+2161,0801902161,Eixample,Sant Antoni,1150,Itàlia,69,6.0,Argentina,False
+2162,0801902162,Eixample,Sant Antoni,1392,Itàlia,80,5.75,Filipines,False
+2163,0801902163,Eixample,Sant Antoni,1817,Itàlia,75,4.13,Argentina,False
+2164,0801902164,Eixample,Sant Antoni,1625,Itàlia,104,6.4,Argentina,False
+2165,0801902165,Eixample,Sant Antoni,1737,Itàlia,102,5.87,Argentina,False
+2166,0801902166,Eixample,Sant Antoni,2098,Itàlia,102,4.86,Filipines,False
+2167,0801902167,Eixample,Sant Antoni,2243,Itàlia,98,4.37,Filipines,False
+2168,0801902168,Eixample,Sant Antoni,2320,Itàlia,102,4.4,Argentina,False
+2169,0801902169,Eixample,Sant Antoni,1525,Itàlia,72,4.72,Argentina,False
+2170,0801902170,Eixample,Sant Antoni,1557,Itàlia,67,4.3,Filipines,False
+2171,0801902171,Eixample,Sant Antoni,1624,Itàlia,66,4.06,Pakistan,False
+2172,0801902172,Eixample,Sant Antoni,1502,Itàlia,63,4.19,Filipines,False
+2173,0801902173,Eixample,Sant Antoni,1502,Itàlia,72,4.79,Filipines,False
+3001,0801903001,Sants-Montjuïc,el Poble-sec,1711,Itàlia,76,4.44,Argentina,False
+3002,0801903002,Sants-Montjuïc,el Poble-sec,1913,Itàlia,85,4.44,Colòmbia,False
+3003,0801903003,Sants-Montjuïc,el Poble-sec,1618,Itàlia,91,5.62,Colòmbia,False
+3004,0801903004,Sants-Montjuïc,el Poble-sec,1544,Itàlia,84,5.44,Colòmbia,False
+3005,0801903005,Sants-Montjuïc,el Poble-sec,1178,Itàlia,55,4.67,Argentina,False
+3006,0801903006,Sants-Montjuïc,el Poble-sec,1440,Itàlia,92,6.39,"Marroc, el",False
+3007,0801903007,Sants-Montjuïc,el Poble-sec,1682,Itàlia,76,4.52,Filipines,False
+3008,0801903008,Sants-Montjuïc,el Poble-sec,1170,Itàlia,55,4.7,República Dominicana,False
+3009,0801903009,Sants-Montjuïc,el Poble-sec,1259,Itàlia,66,5.24,Filipines,False
+3010,0801903010,Sants-Montjuïc,el Poble-sec,1862,Itàlia,65,3.49,Pakistan,False
+3011,0801903011,Sants-Montjuïc,el Poble-sec,1823,Itàlia,103,5.65,Filipines,False
+3012,0801903012,Sants-Montjuïc,el Poble-sec,2151,Itàlia,113,5.25,"Marroc, el",False
+3013,0801903013,Sants-Montjuïc,el Poble-sec,1792,Itàlia,100,5.58,Filipines,False
+3014,0801903014,Sants-Montjuïc,el Poble-sec,1875,Itàlia,113,6.03,Filipines,False
+3015,0801903015,Sants-Montjuïc,el Poble-sec,3301,Itàlia,164,4.97,Pakistan,False
+3016,0801903016,Sants-Montjuïc,el Poble-sec,1228,Itàlia,59,4.8,Filipines,False
+3017,0801903017,Sants-Montjuïc,el Poble-sec,1630,Itàlia,93,5.71,Pakistan,False
+3018,0801903018,Sants-Montjuïc,el Poble-sec,1778,Itàlia,80,4.5,Filipines,False
+3019,0801903019,Sants-Montjuïc,el Poble-sec,1527,Filipines,89,5.83,Filipines,True
+3020,0801903020,Sants-Montjuïc,el Poble-sec,1249,Itàlia,55,4.4,Pakistan,False
+3021,0801903021,Sants-Montjuïc,el Poble-sec,1086,Itàlia,49,4.51,Índia,False
+3022,0801903022,Sants-Montjuïc,el Poble-sec,1442,Itàlia,74,5.13,Índia,False
+3023,0801903023,Sants-Montjuïc,el Poble-sec,1838,Itàlia,97,5.28,Pakistan,False
+3024,0801903024,Sants-Montjuïc,el Poble-sec,2031,Itàlia,105,5.17,Argentina,False
+3025,0801903025,Sants-Montjuïc,la Marina del Prat Vermell,3174,Itàlia,97,3.06,"Marroc, el",False
+3026,0801903026,Sants-Montjuïc,la Marina de Port,1036,Xina,19,1.83,Veneçuela,False
+3027,0801903027,Sants-Montjuïc,la Marina de Port,1689,Xina,39,2.31,Veneçuela,False
+3028,0801903028,Sants-Montjuïc,la Marina de Port,2703,Xina,282,10.43,Xina,True
+3029,0801903029,Sants-Montjuïc,la Marina de Port,1290,Perú,17,1.32,"Marroc, el",False
+3030,0801903030,Sants-Montjuïc,la Marina de Port,1660,Xina,74,4.46,Colòmbia,False
+3031,0801903031,Sants-Montjuïc,la Marina de Port,2534,Xina,50,1.97,Perú,False
+3032,0801903032,Sants-Montjuïc,la Marina de Port,1784,Xina,34,1.91,Pakistan,False
+3033,0801903033,Sants-Montjuïc,la Marina de Port,1547,Pakistan,59,3.81,Perú,False
+3034,0801903034,Sants-Montjuïc,la Marina de Port,1545,Xina,58,3.75,Veneçuela,False
+3035,0801903035,Sants-Montjuïc,la Marina de Port,2268,Perú,44,1.94,Perú,True
+3036,0801903036,Sants-Montjuïc,la Marina de Port,2422,Xina,125,5.16,Xina,True
+3037,0801903037,Sants-Montjuïc,la Marina de Port,986,Hondures,19,1.93,Colòmbia,False
+3038,0801903038,Sants-Montjuïc,la Marina de Port,962,Romania,14,1.46,Equador,False
+3039,0801903039,Sants-Montjuïc,la Marina de Port,2760,"Marroc, el",66,2.39,Filipines,False
+3040,0801903040,Sants-Montjuïc,la Font de la Guatlla,2017,Gàmbia,176,8.73,"Marroc, el",False
+3041,0801903041,Sants-Montjuïc,la Font de la Guatlla,1400,Colòmbia,54,3.86,Colòmbia,True
+3042,0801903042,Sants-Montjuïc,la Font de la Guatlla,1401,Itàlia,48,3.43,Colòmbia,False
+3043,0801903043,Sants-Montjuïc,la Font de la Guatlla,1627,Colòmbia,46,2.83,Colòmbia,True
+3044,0801903044,Sants-Montjuïc,la Font de la Guatlla,1805,Itàlia,65,3.6,Perú,False
+3045,0801903045,Sants-Montjuïc,la Font de la Guatlla,1093,Itàlia,51,4.67,Argentina,False
+3046,0801903046,Sants-Montjuïc,la Font de la Guatlla,1521,Itàlia,55,3.62,Argentina,False
+3047,0801903047,Sants-Montjuïc,Hostafrancs,1798,Itàlia,82,4.56,Argentina,False
+3048,0801903048,Sants-Montjuïc,Hostafrancs,1974,Itàlia,56,2.84,Colòmbia,False
+3049,0801903049,Sants-Montjuïc,Hostafrancs,1707,Itàlia,71,4.16,Argentina,False
+3050,0801903050,Sants-Montjuïc,Hostafrancs,1695,Itàlia,68,4.01,Perú,False
+3051,0801903051,Sants-Montjuïc,Hostafrancs,1849,Itàlia,71,3.84,Colòmbia,False
+3052,0801903052,Sants-Montjuïc,Hostafrancs,1459,Itàlia,68,4.66,Argentina,False
+3053,0801903053,Sants-Montjuïc,Hostafrancs,2278,Itàlia,100,4.39,Argentina,False
+3054,0801903054,Sants-Montjuïc,Hostafrancs,1684,Xina,87,5.17,Xina,True
+3055,0801903055,Sants-Montjuïc,Hostafrancs,1603,Itàlia,58,3.62,Veneçuela,False
+3056,0801903056,Sants-Montjuïc,Hostafrancs,973,Xina,38,3.91,"Marroc, el",False
+3057,0801903057,Sants-Montjuïc,la Bordeta,1506,Itàlia,40,2.66,Colòmbia,False
+3058,0801903058,Sants-Montjuïc,la Bordeta,1895,Xina,77,4.06,Xina,True
+3059,0801903059,Sants-Montjuïc,la Bordeta,1328,Itàlia,43,3.24,Colòmbia,False
+3060,0801903060,Sants-Montjuïc,la Bordeta,1398,Colòmbia,40,2.86,Colòmbia,True
+3061,0801903061,Sants-Montjuïc,la Bordeta,1171,Itàlia,55,4.7,Argentina,False
+3062,0801903062,Sants-Montjuïc,la Bordeta,1706,Itàlia,51,2.99,Perú,False
+3063,0801903063,Sants-Montjuïc,la Bordeta,2066,Itàlia,54,2.61,Argentina,False
+3064,0801903064,Sants-Montjuïc,la Bordeta,2171,Ucraïna,164,7.55,Ucraïna,True
+3065,0801903065,Sants-Montjuïc,la Bordeta,1393,Colòmbia,21,1.51,Colòmbia,True
+3066,0801903066,Sants-Montjuïc,la Bordeta,2394,Colòmbia,48,2.01,Colòmbia,True
+3067,0801903067,Sants-Montjuïc,la Bordeta,1752,Xina,32,1.83,Argentina,False
+3068,0801903068,Sants-Montjuïc,la Bordeta,1172,Xina,31,2.65,Perú,False
+3069,0801903069,Sants-Montjuïc,la Bordeta,1193,Xina,51,4.27,Xina,True
+3070,0801903070,Sants-Montjuïc,Sants - Badal,1459,Xina,47,3.22,Perú,False
+3071,0801903071,Sants-Montjuïc,Sants - Badal,1421,Colòmbia,34,2.39,Colòmbia,True
+3072,0801903072,Sants-Montjuïc,Sants - Badal,1387,Perú,35,2.52,Perú,True
+3073,0801903073,Sants-Montjuïc,Sants - Badal,1631,Xina,39,2.39,Perú,False
+3074,0801903074,Sants-Montjuïc,Sants - Badal,1842,Itàlia,45,2.44,Colòmbia,False
+3075,0801903075,Sants-Montjuïc,Sants - Badal,1764,Colòmbia,58,3.29,Colòmbia,True
+3076,0801903076,Sants-Montjuïc,Sants - Badal,1066,Colòmbia,39,3.66,Colòmbia,True
+3077,0801903077,Sants-Montjuïc,Sants - Badal,1450,Colòmbia,55,3.79,Colòmbia,True
+3078,0801903078,Sants-Montjuïc,Sants - Badal,1752,Colòmbia,51,2.91,Colòmbia,True
+3079,0801903079,Sants-Montjuïc,Sants - Badal,1853,Itàlia,60,3.24,Colòmbia,False
+3080,0801903080,Sants-Montjuïc,Sants - Badal,1537,Colòmbia,42,2.73,Colòmbia,True
+3081,0801903081,Sants-Montjuïc,Sants - Badal,2038,Colòmbia,52,2.55,Colòmbia,True
+3082,0801903082,Sants-Montjuïc,Sants - Badal,1884,Xina,42,2.23,Perú,False
+3083,0801903083,Sants-Montjuïc,Sants - Badal,1357,Perú,33,2.43,Colòmbia,False
+3084,0801903084,Sants-Montjuïc,Sants - Badal,1455,Perú,33,2.27,Perú,True
+3085,0801903085,Sants-Montjuïc,Sants - Badal,1336,Itàlia,34,2.54,Colòmbia,False
+3086,0801903086,Sants-Montjuïc,Sants,1271,Itàlia,28,2.2,Argentina,False
+3087,0801903087,Sants-Montjuïc,Sants,1551,Veneçuela,35,2.26,Argentina,False
+3088,0801903088,Sants-Montjuïc,Sants,1394,Itàlia,31,2.22,Veneçuela,False
+3089,0801903089,Sants-Montjuïc,Sants,1209,Itàlia,39,3.23,Perú,False
+3090,0801903090,Sants-Montjuïc,Sants,1008,Itàlia,27,2.68,Colòmbia,False
+3091,0801903091,Sants-Montjuïc,Sants,1457,Itàlia,39,2.68,Argentina,False
+3092,0801903092,Sants-Montjuïc,Sants,1229,Itàlia,32,2.6,Colòmbia,False
+3093,0801903093,Sants-Montjuïc,Sants,1455,Veneçuela,27,1.86,Veneçuela,True
+3094,0801903094,Sants-Montjuïc,Sants,1243,Itàlia,32,2.57,Argentina,False
+3095,0801903095,Sants-Montjuïc,Sants,1624,Itàlia,49,3.02,Perú,False
+3096,0801903096,Sants-Montjuïc,Sants,1593,Colòmbia,39,2.45,Equador,False
+3097,0801903097,Sants-Montjuïc,Sants,1640,Colòmbia,51,3.11,Argentina,False
+3098,0801903098,Sants-Montjuïc,Sants,1541,Itàlia,59,3.83,Colòmbia,False
+3099,0801903099,Sants-Montjuïc,Sants,1066,Itàlia,51,4.78,Argentina,False
+3100,0801903100,Sants-Montjuïc,Sants,1357,Itàlia,54,3.98,Perú,False
+3101,0801903101,Sants-Montjuïc,Sants,6717,Itàlia,34,0.51,Veneçuela,False
+3102,0801903102,Sants-Montjuïc,Sants,1411,Itàlia,42,2.98,Argentina,False
+3103,0801903103,Sants-Montjuïc,Sants,1140,Itàlia,20,1.75,Colòmbia,False
+3104,0801903104,Sants-Montjuïc,Sants,1452,Itàlia,60,4.13,Equador,False
+3105,0801903105,Sants-Montjuïc,Sants,1184,Itàlia,48,4.05,Argentina,False
+3106,0801903106,Sants-Montjuïc,Sants,1328,Itàlia,46,3.46,Veneçuela,False
+3107,0801903107,Sants-Montjuïc,Sants,1856,Xina,76,4.09,Argentina,False
+3108,0801903108,Sants-Montjuïc,Sants,1647,Itàlia,50,3.04,Colòmbia,False
+3109,0801903109,Sants-Montjuïc,Sants,1578,Itàlia,47,2.98,Perú,False
+3110,0801903110,Sants-Montjuïc,Sants,1439,Itàlia,47,3.27,Argentina,False
+3111,0801903111,Sants-Montjuïc,Sants,1331,Itàlia,62,4.66,Veneçuela,False
+3112,0801903112,Sants-Montjuïc,Sants,1894,Itàlia,41,2.16,Argentina,False
+3113,0801903113,Sants-Montjuïc,Sants,1591,Itàlia,56,3.52,Argentina,False
+3114,0801903114,Sants-Montjuïc,Sants,1452,Itàlia,36,2.48,Perú,False
+3211,0801903211,Sants-Montjuïc,la Marina de Port,1545,Filipines,35,2.27,Filipines,True
+3212,0801903212,Sants-Montjuïc,la Marina de Port,2608,Xina,153,5.87,Perú,False
+3213,0801903213,Sants-Montjuïc,la Marina de Port,2419,Xina,105,4.34,Perú,False
+4001,0801904001,Les Corts,les Corts,1254,Itàlia,31,2.47,Argentina,False
+4002,0801904002,Les Corts,les Corts,1895,Itàlia,31,1.64,Argentina,False
+4003,0801904003,Les Corts,les Corts,1068,Itàlia,25,2.34,Argentina,False
+4004,0801904004,Les Corts,les Corts,1061,Itàlia,21,1.98,Perú,False
+4005,0801904005,Les Corts,les Corts,1216,Itàlia,39,3.21,Argentina,False
+4006,0801904006,Les Corts,les Corts,1178,Xina,28,2.38,Colòmbia,False
+4007,0801904007,Les Corts,les Corts,1101,Itàlia,37,3.36,Argentina,False
+4008,0801904008,Les Corts,les Corts,1036,Itàlia,28,2.7,Perú,False
+4009,0801904009,Les Corts,les Corts,1467,Itàlia,30,2.04,Perú,False
+4010,0801904010,Les Corts,les Corts,880,"Estats Units, els",13,1.48,Colòmbia,False
+4011,0801904011,Les Corts,les Corts,1730,"Estats Units, els",46,2.66,Argentina,False
+4012,0801904012,Les Corts,les Corts,1297,Itàlia,27,2.08,Argentina,False
+4013,0801904013,Les Corts,les Corts,1217,Itàlia,40,3.29,Argentina,False
+4014,0801904014,Les Corts,les Corts,757,Itàlia,22,2.91,Perú,False
+4015,0801904015,Les Corts,les Corts,1933,Itàlia,31,1.6,Colòmbia,False
+4016,0801904016,Les Corts,les Corts,1073,Itàlia,24,2.24,Argentina,False
+4017,0801904017,Les Corts,les Corts,1165,Itàlia,21,1.8,Argentina,False
+4018,0801904018,Les Corts,les Corts,1565,Itàlia,45,2.88,Argentina,False
+4019,0801904019,Les Corts,les Corts,1428,Itàlia,42,2.94,Argentina,False
+4020,0801904020,Les Corts,les Corts,1493,Itàlia,36,2.41,Argentina,False
+4021,0801904021,Les Corts,les Corts,1340,Itàlia,33,2.46,Argentina,False
+4022,0801904022,Les Corts,les Corts,1647,Itàlia,71,4.31,Argentina,False
+4023,0801904023,Les Corts,les Corts,1056,Iran,22,2.08,Iran,True
+4024,0801904024,Les Corts,les Corts,1016,Iran,12,1.18,Argentina,False
+4025,0801904025,Les Corts,les Corts,1193,Itàlia,36,3.02,Argentina,False
+4026,0801904026,Les Corts,les Corts,1252,Itàlia,28,2.24,Argentina,False
+4027,0801904027,Les Corts,les Corts,1402,Itàlia,41,2.92,Argentina,False
+4028,0801904028,Les Corts,les Corts,1376,Itàlia,45,3.27,Veneçuela,False
+4029,0801904029,Les Corts,les Corts,1101,Itàlia,20,1.82,Colòmbia,False
+4030,0801904030,Les Corts,les Corts,1797,Itàlia,34,1.89,Argentina,False
+4031,0801904031,Les Corts,les Corts,2177,Itàlia,29,1.33,Argentina,False
+4032,0801904032,Les Corts,les Corts,1575,Itàlia,40,2.54,Veneçuela,False
+4033,0801904033,Les Corts,les Corts,1170,Colòmbia,35,2.99,Colòmbia,True
+4034,0801904034,Les Corts,les Corts,1391,Colòmbia,18,1.29,Veneçuela,False
+4035,0801904035,Les Corts,les Corts,1343,Itàlia,28,2.08,Argentina,False
+4036,0801904036,Les Corts,la Maternitat i Sant Ramon,1806,Itàlia,60,3.32,Perú,False
+4037,0801904037,Les Corts,la Maternitat i Sant Ramon,2256,Itàlia,47,2.08,Perú,False
+4038,0801904038,Les Corts,la Maternitat i Sant Ramon,1231,Itàlia,39,3.17,Argentina,False
+4039,0801904039,Les Corts,la Maternitat i Sant Ramon,1245,Colòmbia,25,2.01,Colòmbia,True
+4040,0801904040,Les Corts,la Maternitat i Sant Ramon,1686,Itàlia,56,3.32,Colòmbia,False
+4041,0801904041,Les Corts,la Maternitat i Sant Ramon,1374,Colòmbia,52,3.78,Colòmbia,True
+4042,0801904042,Les Corts,la Maternitat i Sant Ramon,1760,Itàlia,40,2.27,Perú,False
+4043,0801904043,Les Corts,la Maternitat i Sant Ramon,1583,Itàlia,28,1.77,Veneçuela,False
+4044,0801904044,Les Corts,la Maternitat i Sant Ramon,1671,Itàlia,53,3.17,Colòmbia,False
+4045,0801904045,Les Corts,la Maternitat i Sant Ramon,1408,Itàlia,44,3.12,Perú,False
+4046,0801904046,Les Corts,la Maternitat i Sant Ramon,2369,Itàlia,37,1.56,Argentina,False
+4047,0801904047,Les Corts,la Maternitat i Sant Ramon,1929,Itàlia,37,1.92,Veneçuela,False
+4048,0801904048,Les Corts,la Maternitat i Sant Ramon,1510,Itàlia,38,2.52,Argentina,False
+4049,0801904049,Les Corts,la Maternitat i Sant Ramon,1357,Iran,44,3.24,Xina,False
+4050,0801904050,Les Corts,Pedralbes,2075,Itàlia,53,2.55,Argentina,False
+4051,0801904051,Les Corts,Pedralbes,1690,Itàlia,39,2.31,Argentina,False
+4052,0801904052,Les Corts,Pedralbes,2210,França,49,2.22,Rússia,False
+4053,0801904053,Les Corts,Pedralbes,1810,Xina,57,3.15,Colòmbia,False
+4054,0801904054,Les Corts,Pedralbes,1065,Xina,46,4.32,Xina,True
+4055,0801904055,Les Corts,Pedralbes,1646,França,133,8.08,França,True
+4056,0801904056,Les Corts,Pedralbes,1977,França,83,4.2,Rússia,False
+4084,0801904084,Les Corts,la Maternitat i Sant Ramon,1435,Itàlia,29,2.02,Perú,False
+5001,0801905001,Sarrià-Sant Gervasi,"Vallvidrera, el Tibidabo i les Planes",1909,Itàlia,64,3.35,Argentina,False
+5002,0801905002,Sarrià-Sant Gervasi,"Vallvidrera, el Tibidabo i les Planes",1654,França,36,2.18,França,True
+5003,0801905003,Sarrià-Sant Gervasi,"Vallvidrera, el Tibidabo i les Planes",1303,França,38,2.92,França,True
+5004,0801905004,Sarrià-Sant Gervasi,Sarrià,1052,Itàlia,20,1.9,França,False
+5005,0801905005,Sarrià-Sant Gervasi,Sarrià,1249,França,59,4.72,França,True
+5006,0801905006,Sarrià-Sant Gervasi,Sarrià,1806,França,119,6.59,França,True
+5007,0801905007,Sarrià-Sant Gervasi,Sarrià,1794,Rússia,59,3.29,Rússia,True
+5008,0801905008,Sarrià-Sant Gervasi,Sarrià,1761,Itàlia,46,2.61,Argentina,False
+5009,0801905009,Sarrià-Sant Gervasi,Sarrià,1613,Itàlia,34,2.11,Colòmbia,False
+5010,0801905010,Sarrià-Sant Gervasi,Sarrià,1514,Itàlia,65,4.29,Itàlia,True
+5011,0801905011,Sarrià-Sant Gervasi,Sarrià,1479,Itàlia,45,3.04,Argentina,False
+5012,0801905012,Sarrià-Sant Gervasi,Sarrià,1377,França,35,2.54,França,True
+5013,0801905013,Sarrià-Sant Gervasi,Sarrià,1665,Itàlia,47,2.82,Veneçuela,False
+5014,0801905014,Sarrià-Sant Gervasi,Sarrià,1573,França,70,4.45,França,True
+5015,0801905015,Sarrià-Sant Gervasi,Sarrià,1590,França,51,3.21,França,True
+5016,0801905016,Sarrià-Sant Gervasi,Sarrià,1929,Itàlia,66,3.42,Veneçuela,False
+5017,0801905017,Sarrià-Sant Gervasi,Sarrià,1554,França,51,3.28,França,True
+5018,0801905018,Sarrià-Sant Gervasi,Sarrià,1304,Itàlia,49,3.76,Argentina,False
+5019,0801905019,Sarrià-Sant Gervasi,Sarrià,1666,Japó,23,1.38,Japó,True
+5020,0801905020,Sarrià-Sant Gervasi,les Tres Torres,1141,Itàlia,45,3.94,Argentina,False
+5021,0801905021,Sarrià-Sant Gervasi,les Tres Torres,1336,"Estats Units, els",35,2.62,Rússia,False
+5022,0801905022,Sarrià-Sant Gervasi,les Tres Torres,1681,Itàlia,31,1.84,Argentina,False
+5023,0801905023,Sarrià-Sant Gervasi,les Tres Torres,1483,França,36,2.43,França,True
+5024,0801905024,Sarrià-Sant Gervasi,les Tres Torres,1941,Itàlia,43,2.22,Argentina,False
+5025,0801905025,Sarrià-Sant Gervasi,les Tres Torres,1294,"Estats Units, els",50,3.86,"Estats Units, els",True
+5026,0801905026,Sarrià-Sant Gervasi,les Tres Torres,1430,Itàlia,21,1.47,"Estats Units, els",False
+5027,0801905027,Sarrià-Sant Gervasi,les Tres Torres,1301,França,16,1.23,França,True
+5028,0801905028,Sarrià-Sant Gervasi,les Tres Torres,1649,"Marroc, el",45,2.73,"Marroc, el",True
+5029,0801905029,Sarrià-Sant Gervasi,les Tres Torres,1671,França,31,1.86,França,True
+5030,0801905030,Sarrià-Sant Gervasi,les Tres Torres,1414,França,19,1.34,França,True
+5031,0801905031,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1555,Itàlia,35,2.25,"Estats Units, els",False
+5032,0801905032,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1891,Rússia,46,2.43,Rússia,True
+5033,0801905033,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1524,Rússia,56,3.67,Rússia,True
+5034,0801905034,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1199,Itàlia,26,2.17,Itàlia,True
+5035,0801905035,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1143,Itàlia,20,1.75,Rússia,False
+5036,0801905036,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1816,França,27,1.49,Argentina,False
+5037,0801905037,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1490,França,31,2.08,Argentina,False
+5038,0801905038,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1447,Rússia,45,3.11,Rússia,True
+5039,0801905039,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1561,Itàlia,25,1.6,Colòmbia,False
+5040,0801905040,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1478,Itàlia,50,3.38,Veneçuela,False
+5041,0801905041,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,2191,Itàlia,43,1.96,Argentina,False
+5042,0801905042,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1374,Itàlia,32,2.33,Argentina,False
+5043,0801905043,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1509,Itàlia,38,2.52,Argentina,False
+5044,0801905044,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1367,Itàlia,39,2.85,Argentina,False
+5045,0801905045,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1615,Itàlia,28,1.73,França,False
+5046,0801905046,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1117,Itàlia,12,1.07,França,False
+5047,0801905047,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1233,Itàlia,18,1.46,França,False
+5048,0801905048,Sarrià-Sant Gervasi,Sant Gervasi - la Bonanova,1283,França,24,1.87,Veneçuela,False
+5049,0801905049,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1746,Itàlia,35,2.0,"Estats Units, els",False
+5050,0801905050,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1760,Itàlia,31,1.76,Argentina,False
+5051,0801905051,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1645,França,27,1.64,Veneçuela,False
+5052,0801905052,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1424,Itàlia,41,2.88,"Estats Units, els",False
+5053,0801905053,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1485,Itàlia,36,2.42,Brasil,False
+5054,0801905054,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1008,Itàlia,19,1.88,Israel,False
+5055,0801905055,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1407,"Estats Units, els",31,2.2,"Estats Units, els",True
+5056,0801905056,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1198,"Estats Units, els",37,3.09,"Estats Units, els",True
+5057,0801905057,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1684,Rússia,29,1.72,Rússia,True
+5058,0801905058,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1573,"Estats Units, els",63,4.01,"Estats Units, els",True
+5059,0801905059,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1550,Itàlia,35,2.26,Rússia,False
+5060,0801905060,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1143,Itàlia,30,2.62,"Estats Units, els",False
+5061,0801905061,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1517,Itàlia,57,3.76,Argentina,False
+5062,0801905062,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1651,França,33,2.0,Argentina,False
+5063,0801905063,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1615,Itàlia,50,3.1,Argentina,False
+5064,0801905064,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1752,Itàlia,63,3.6,Argentina,False
+5065,0801905065,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1772,Itàlia,58,3.27,Argentina,False
+5066,0801905066,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1386,Itàlia,37,2.67,Argentina,False
+5067,0801905067,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1390,Itàlia,51,3.67,Argentina,False
+5068,0801905068,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1729,Itàlia,67,3.88,Argentina,False
+5069,0801905069,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1799,Itàlia,59,3.28,França,False
+5070,0801905070,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1521,Itàlia,56,3.68,Argentina,False
+5071,0801905071,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1974,Itàlia,84,4.26,Rússia,False
+5072,0801905072,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1727,Itàlia,56,3.24,Argentina,False
+5073,0801905073,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1635,Itàlia,41,2.51,Argentina,False
+5074,0801905074,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1660,Itàlia,65,3.92,Argentina,False
+5075,0801905075,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1925,Itàlia,60,3.12,Argentina,False
+5076,0801905076,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1487,Itàlia,39,2.62,Argentina,False
+5077,0801905077,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1571,Itàlia,39,2.48,Argentina,False
+5078,0801905078,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,2119,Itàlia,48,2.27,Argentina,False
+5079,0801905079,Sarrià-Sant Gervasi,Sant Gervasi - Galvany,1333,Itàlia,39,2.93,Argentina,False
+5080,0801905080,Sarrià-Sant Gervasi,el Putxet i el Farró,1391,Itàlia,57,4.1,Argentina,False
+5081,0801905081,Sarrià-Sant Gervasi,el Putxet i el Farró,1621,Itàlia,48,2.96,Argentina,False
+5082,0801905082,Sarrià-Sant Gervasi,el Putxet i el Farró,1701,Itàlia,85,5.0,Argentina,False
+5083,0801905083,Sarrià-Sant Gervasi,el Putxet i el Farró,1275,Itàlia,34,2.67,Colòmbia,False
+5084,0801905084,Sarrià-Sant Gervasi,el Putxet i el Farró,1396,Itàlia,68,4.87,Argentina,False
+5085,0801905085,Sarrià-Sant Gervasi,el Putxet i el Farró,1355,Itàlia,56,4.13,Argentina,False
+5086,0801905086,Sarrià-Sant Gervasi,el Putxet i el Farró,1375,Itàlia,69,5.02,Argentina,False
+5087,0801905087,Sarrià-Sant Gervasi,el Putxet i el Farró,1686,Itàlia,56,3.32,Argentina,False
+5088,0801905088,Sarrià-Sant Gervasi,el Putxet i el Farró,1724,Itàlia,52,3.02,Veneçuela,False
+5089,0801905089,Sarrià-Sant Gervasi,el Putxet i el Farró,1823,Itàlia,65,3.57,Argentina,False
+5090,0801905090,Sarrià-Sant Gervasi,el Putxet i el Farró,1955,Itàlia,95,4.86,Argentina,False
+5091,0801905091,Sarrià-Sant Gervasi,el Putxet i el Farró,1554,Itàlia,65,4.18,Argentina,False
+5092,0801905092,Sarrià-Sant Gervasi,el Putxet i el Farró,1643,França,28,1.7,Argentina,False
+5093,0801905093,Sarrià-Sant Gervasi,el Putxet i el Farró,1226,Itàlia,32,2.61,Argentina,False
+5094,0801905094,Sarrià-Sant Gervasi,el Putxet i el Farró,2827,Itàlia,63,2.23,Argentina,False
+5095,0801905095,Sarrià-Sant Gervasi,el Putxet i el Farró,1769,Itàlia,57,3.22,Veneçuela,False
+5096,0801905096,Sarrià-Sant Gervasi,el Putxet i el Farró,1166,Itàlia,45,3.86,Argentina,False
+5097,0801905097,Sarrià-Sant Gervasi,el Putxet i el Farró,1713,Itàlia,54,3.15,Veneçuela,False
+5098,0801905098,Sarrià-Sant Gervasi,el Putxet i el Farró,1588,Itàlia,49,3.09,Argentina,False
+6001,0801906001,Gràcia,Vallcarca i els Penitents,1308,Itàlia,51,3.9,Argentina,False
+6002,0801906002,Gràcia,Vallcarca i els Penitents,1594,Itàlia,65,4.08,Argentina,False
+6003,0801906003,Gràcia,Vallcarca i els Penitents,2460,Itàlia,103,4.19,Argentina,False
+6004,0801906004,Gràcia,Vallcarca i els Penitents,1401,Itàlia,45,3.21,Argentina,False
+6006,0801906006,Gràcia,Vallcarca i els Penitents,1074,Itàlia,24,2.23,Argentina,False
+6007,0801906007,Gràcia,Vallcarca i els Penitents,2012,Itàlia,60,2.98,Veneçuela,False
+6008,0801906008,Gràcia,Vallcarca i els Penitents,2122,Itàlia,71,3.35,Veneçuela,False
+6009,0801906009,Gràcia,Vallcarca i els Penitents,1388,Itàlia,23,1.66,Argentina,False
+6010,0801906010,Gràcia,Vallcarca i els Penitents,1081,Itàlia,32,2.96,Argentina,False
+6011,0801906011,Gràcia,Vallcarca i els Penitents,1313,Itàlia,29,2.21,Argentina,False
+6012,0801906012,Gràcia,Vallcarca i els Penitents,1171,Itàlia,36,3.07,Argentina,False
+6013,0801906013,Gràcia,el Coll,1922,Itàlia,59,3.07,Argentina,False
+6014,0801906014,Gràcia,el Coll,1487,Itàlia,37,2.49,Perú,False
+6015,0801906015,Gràcia,el Coll,1464,Colòmbia,40,2.73,Veneçuela,False
+6016,0801906016,Gràcia,el Coll,1685,Colòmbia,49,2.91,Colòmbia,True
+6017,0801906017,Gràcia,el Coll,1497,Itàlia,42,2.81,Argentina,False
+6018,0801906018,Gràcia,la Salut,1400,Itàlia,84,6.0,Argentina,False
+6019,0801906019,Gràcia,la Salut,1583,Itàlia,77,4.86,Argentina,False
+6020,0801906020,Gràcia,la Salut,1255,Itàlia,52,4.14,Argentina,False
+6021,0801906021,Gràcia,la Salut,1403,Itàlia,36,2.57,Colòmbia,False
+6022,0801906022,Gràcia,la Salut,1402,Itàlia,46,3.28,Veneçuela,False
+6023,0801906023,Gràcia,la Salut,1279,Itàlia,19,1.49,Argentina,False
+6024,0801906024,Gràcia,la Salut,1751,Itàlia,52,2.97,Veneçuela,False
+6025,0801906025,Gràcia,la Salut,1470,Itàlia,29,1.97,Argentina,False
+6026,0801906026,Gràcia,la Salut,1149,Itàlia,40,3.48,Argentina,False
+6027,0801906027,Gràcia,la Salut,1251,Itàlia,45,3.6,Veneçuela,False
+6028,0801906028,Gràcia,la Vila de Gràcia,1339,Itàlia,81,6.05,Argentina,False
+6029,0801906029,Gràcia,la Vila de Gràcia,1437,Itàlia,53,3.69,Argentina,False
+6030,0801906030,Gràcia,la Vila de Gràcia,1372,Itàlia,62,4.52,Argentina,False
+6031,0801906031,Gràcia,la Vila de Gràcia,1136,Itàlia,62,5.46,Itàlia,True
+6032,0801906032,Gràcia,la Vila de Gràcia,1169,Itàlia,33,2.82,Argentina,False
+6033,0801906033,Gràcia,la Vila de Gràcia,1344,Itàlia,77,5.73,Argentina,False
+6034,0801906034,Gràcia,la Vila de Gràcia,1215,Itàlia,55,4.53,Argentina,False
+6035,0801906035,Gràcia,la Vila de Gràcia,1095,Itàlia,48,4.38,Veneçuela,False
+6036,0801906036,Gràcia,la Vila de Gràcia,1500,Itàlia,68,4.53,Argentina,False
+6037,0801906037,Gràcia,la Vila de Gràcia,1111,Itàlia,48,4.32,Argentina,False
+6038,0801906038,Gràcia,la Vila de Gràcia,1570,Itàlia,72,4.59,Argentina,False
+6039,0801906039,Gràcia,la Vila de Gràcia,1634,Itàlia,103,6.3,Argentina,False
+6040,0801906040,Gràcia,la Vila de Gràcia,1779,Itàlia,88,4.95,Argentina,False
+6041,0801906041,Gràcia,la Vila de Gràcia,1858,Itàlia,83,4.47,Argentina,False
+6042,0801906042,Gràcia,la Vila de Gràcia,1755,Itàlia,66,3.76,Argentina,False
+6043,0801906043,Gràcia,la Vila de Gràcia,1343,Itàlia,61,4.54,Colòmbia,False
+6044,0801906044,Gràcia,la Vila de Gràcia,1689,Itàlia,102,6.04,Itàlia,True
+6045,0801906045,Gràcia,la Vila de Gràcia,1239,Itàlia,78,6.3,Argentina,False
+6046,0801906046,Gràcia,la Vila de Gràcia,1169,Itàlia,68,5.82,Argentina,False
+6047,0801906047,Gràcia,la Vila de Gràcia,1270,Itàlia,95,7.48,Argentina,False
+6048,0801906048,Gràcia,la Vila de Gràcia,1402,Itàlia,98,6.99,Argentina,False
+6049,0801906049,Gràcia,la Vila de Gràcia,1135,Itàlia,76,6.7,Argentina,False
+6050,0801906050,Gràcia,la Vila de Gràcia,1273,Itàlia,86,6.76,Argentina,False
+6051,0801906051,Gràcia,la Vila de Gràcia,1276,Itàlia,55,4.31,Argentina,False
+6052,0801906052,Gràcia,la Vila de Gràcia,1482,Itàlia,89,6.01,Argentina,False
+6053,0801906053,Gràcia,la Vila de Gràcia,1545,Itàlia,87,5.63,Argentina,False
+6054,0801906054,Gràcia,la Vila de Gràcia,1571,Itàlia,96,6.11,Argentina,False
+6055,0801906055,Gràcia,la Vila de Gràcia,1373,Itàlia,87,6.34,Argentina,False
+6056,0801906056,Gràcia,la Vila de Gràcia,1702,Itàlia,120,7.05,Argentina,False
+6057,0801906057,Gràcia,la Vila de Gràcia,1531,Itàlia,101,6.6,Itàlia,True
+6058,0801906058,Gràcia,la Vila de Gràcia,1742,Itàlia,90,5.17,Argentina,False
+6059,0801906059,Gràcia,la Vila de Gràcia,1508,Itàlia,105,6.96,Argentina,False
+6060,0801906060,Gràcia,la Vila de Gràcia,1775,Itàlia,97,5.46,Argentina,False
+6061,0801906061,Gràcia,la Vila de Gràcia,1377,Itàlia,68,4.94,Veneçuela,False
+6062,0801906062,Gràcia,la Vila de Gràcia,1230,Itàlia,63,5.12,Argentina,False
+6063,0801906063,Gràcia,la Vila de Gràcia,1493,Itàlia,70,4.69,Argentina,False
+6064,0801906064,Gràcia,el Camp d'en Grassot i Gràcia Nova,1926,Itàlia,80,4.15,Argentina,False
+6065,0801906065,Gràcia,el Camp d'en Grassot i Gràcia Nova,1153,Itàlia,59,5.12,Argentina,False
+6066,0801906066,Gràcia,el Camp d'en Grassot i Gràcia Nova,1006,Itàlia,60,5.96,Argentina,False
+6067,0801906067,Gràcia,el Camp d'en Grassot i Gràcia Nova,1892,Itàlia,110,5.81,Argentina,False
+6068,0801906068,Gràcia,el Camp d'en Grassot i Gràcia Nova,1589,Itàlia,90,5.66,Itàlia,True
+6069,0801906069,Gràcia,el Camp d'en Grassot i Gràcia Nova,1108,Itàlia,50,4.51,Argentina,False
+6070,0801906070,Gràcia,el Camp d'en Grassot i Gràcia Nova,1922,Itàlia,109,5.67,Argentina,False
+6071,0801906071,Gràcia,el Camp d'en Grassot i Gràcia Nova,1100,Xina,53,4.82,Argentina,False
+6072,0801906072,Gràcia,el Camp d'en Grassot i Gràcia Nova,1689,Itàlia,64,3.79,Argentina,False
+6073,0801906073,Gràcia,el Camp d'en Grassot i Gràcia Nova,1325,Itàlia,61,4.6,Argentina,False
+6074,0801906074,Gràcia,el Camp d'en Grassot i Gràcia Nova,1158,Itàlia,47,4.06,Argentina,False
+6075,0801906075,Gràcia,el Camp d'en Grassot i Gràcia Nova,1119,Itàlia,47,4.2,Perú,False
+6076,0801906076,Gràcia,el Camp d'en Grassot i Gràcia Nova,1246,Itàlia,46,3.69,Argentina,False
+6077,0801906077,Gràcia,el Camp d'en Grassot i Gràcia Nova,1213,Itàlia,48,3.96,Pakistan,False
+6078,0801906078,Gràcia,el Camp d'en Grassot i Gràcia Nova,1347,Itàlia,75,5.57,Argentina,False
+6079,0801906079,Gràcia,el Camp d'en Grassot i Gràcia Nova,1178,Itàlia,55,4.67,Argentina,False
+6080,0801906080,Gràcia,el Camp d'en Grassot i Gràcia Nova,1132,Itàlia,37,3.27,Argentina,False
+6081,0801906081,Gràcia,el Camp d'en Grassot i Gràcia Nova,1342,Itàlia,70,5.22,Argentina,False
+6082,0801906082,Gràcia,el Camp d'en Grassot i Gràcia Nova,3329,Itàlia,56,1.68,Argentina,False
+6083,0801906083,Gràcia,el Camp d'en Grassot i Gràcia Nova,1681,Itàlia,55,3.27,Argentina,False
+6084,0801906084,Gràcia,el Camp d'en Grassot i Gràcia Nova,1497,Itàlia,52,3.47,Colòmbia,False
+6085,0801906085,Gràcia,el Camp d'en Grassot i Gràcia Nova,1356,Itàlia,56,4.13,Argentina,False
+6086,0801906086,Gràcia,el Camp d'en Grassot i Gràcia Nova,1009,Itàlia,33,3.27,Argentina,False
+6087,0801906087,Gràcia,el Camp d'en Grassot i Gràcia Nova,1809,Itàlia,46,2.54,Argentina,False
+6088,0801906088,Gràcia,el Camp d'en Grassot i Gràcia Nova,1285,Itàlia,41,3.19,Argentina,False
+7001,0801907001,Horta-Guinardó,el Baix Guinardó,1564,Itàlia,55,3.52,Argentina,False
+7002,0801907002,Horta-Guinardó,el Baix Guinardó,1100,Itàlia,27,2.45,Perú,False
+7003,0801907003,Horta-Guinardó,el Baix Guinardó,1342,Itàlia,48,3.58,Perú,False
+7004,0801907004,Horta-Guinardó,el Baix Guinardó,1586,Itàlia,99,6.24,Argentina,False
+7005,0801907005,Horta-Guinardó,el Baix Guinardó,1453,Itàlia,54,3.72,Argentina,False
+7006,0801907006,Horta-Guinardó,el Baix Guinardó,956,Itàlia,30,3.14,Argentina,False
+7007,0801907007,Horta-Guinardó,el Baix Guinardó,1398,Itàlia,40,2.86,Veneçuela,False
+7008,0801907008,Horta-Guinardó,el Baix Guinardó,1399,Itàlia,38,2.72,Colòmbia,False
+7009,0801907009,Horta-Guinardó,el Baix Guinardó,1317,Itàlia,73,5.54,Veneçuela,False
+7010,0801907010,Horta-Guinardó,el Baix Guinardó,1325,Itàlia,48,3.62,Argentina,False
+7011,0801907011,Horta-Guinardó,el Baix Guinardó,1154,Itàlia,62,5.37,Argentina,False
+7012,0801907012,Horta-Guinardó,el Baix Guinardó,1598,Perú,55,3.44,Perú,True
+7013,0801907013,Horta-Guinardó,el Baix Guinardó,1232,Itàlia,31,2.52,Colòmbia,False
+7014,0801907014,Horta-Guinardó,el Baix Guinardó,907,Itàlia,40,4.41,Argentina,False
+7015,0801907015,Horta-Guinardó,el Baix Guinardó,1422,Itàlia,38,2.67,Colòmbia,False
+7016,0801907016,Horta-Guinardó,el Baix Guinardó,1343,Itàlia,54,4.02,Veneçuela,False
+7017,0801907017,Horta-Guinardó,el Baix Guinardó,1805,Itàlia,42,2.33,Veneçuela,False
+7018,0801907018,Horta-Guinardó,el Baix Guinardó,1714,Itàlia,46,2.68,Colòmbia,False
+7019,0801907019,Horta-Guinardó,el Baix Guinardó,1657,Itàlia,39,2.35,Perú,False
+7020,0801907020,Horta-Guinardó,Can Baró,1725,Itàlia,56,3.25,Perú,False
+7021,0801907021,Horta-Guinardó,Can Baró,1094,Itàlia,29,2.65,Argentina,False
+7022,0801907022,Horta-Guinardó,Can Baró,1190,Colòmbia,27,2.27,Colòmbia,True
+7023,0801907023,Horta-Guinardó,Can Baró,1404,Itàlia,48,3.42,Colòmbia,False
+7024,0801907024,Horta-Guinardó,Can Baró,1574,Itàlia,55,3.49,Veneçuela,False
+7025,0801907025,Horta-Guinardó,Can Baró,1536,Itàlia,51,3.32,Colòmbia,False
+7026,0801907026,Horta-Guinardó,Can Baró,1122,Itàlia,24,2.14,Colòmbia,False
+7027,0801907027,Horta-Guinardó,el Guinardó,2167,Itàlia,60,2.77,Colòmbia,False
+7028,0801907028,Horta-Guinardó,el Guinardó,1531,Itàlia,64,4.18,Argentina,False
+7029,0801907029,Horta-Guinardó,el Guinardó,1308,Itàlia,44,3.36,Veneçuela,False
+7030,0801907030,Horta-Guinardó,el Guinardó,1520,Itàlia,44,2.89,Perú,False
+7031,0801907031,Horta-Guinardó,el Guinardó,1618,Itàlia,63,3.89,Colòmbia,False
+7032,0801907032,Horta-Guinardó,el Guinardó,1514,Itàlia,41,2.71,Colòmbia,False
+7033,0801907033,Horta-Guinardó,el Guinardó,1493,Itàlia,50,3.35,Perú,False
+7034,0801907034,Horta-Guinardó,el Guinardó,1921,Itàlia,70,3.64,Argentina,False
+7035,0801907035,Horta-Guinardó,el Guinardó,1855,Itàlia,54,2.91,Argentina,False
+7036,0801907036,Horta-Guinardó,el Guinardó,1497,Ucraïna,37,2.47,Veneçuela,False
+7037,0801907037,Horta-Guinardó,el Guinardó,1564,Colòmbia,46,2.94,Colòmbia,True
+7038,0801907038,Horta-Guinardó,el Guinardó,1336,Itàlia,34,2.54,Perú,False
+7039,0801907039,Horta-Guinardó,el Guinardó,1650,Itàlia,53,3.21,Perú,False
+7040,0801907040,Horta-Guinardó,el Guinardó,1586,Itàlia,59,3.72,Argentina,False
+7041,0801907041,Horta-Guinardó,el Guinardó,1472,Itàlia,71,4.82,Perú,False
+7042,0801907042,Horta-Guinardó,el Guinardó,1655,Itàlia,40,2.42,Perú,False
+7043,0801907043,Horta-Guinardó,el Guinardó,1490,Itàlia,33,2.21,Veneçuela,False
+7044,0801907044,Horta-Guinardó,el Guinardó,1365,Itàlia,36,2.64,Argentina,False
+7045,0801907045,Horta-Guinardó,el Guinardó,1722,Itàlia,53,3.08,Perú,False
+7046,0801907046,Horta-Guinardó,el Guinardó,1405,Colòmbia,35,2.49,Colòmbia,True
+7047,0801907047,Horta-Guinardó,el Guinardó,1567,Itàlia,38,2.43,Colòmbia,False
+7048,0801907048,Horta-Guinardó,el Guinardó,1371,Colòmbia,37,2.7,Colòmbia,True
+7049,0801907049,Horta-Guinardó,el Guinardó,1208,Colòmbia,26,2.15,Colòmbia,True
+7050,0801907050,Horta-Guinardó,el Guinardó,1385,Colòmbia,59,4.26,Colòmbia,True
+7051,0801907051,Horta-Guinardó,el Guinardó,1939,Colòmbia,59,3.04,Colòmbia,True
+7052,0801907052,Horta-Guinardó,la Font d'en Fargues,1347,Itàlia,30,2.23,Veneçuela,False
+7053,0801907053,Horta-Guinardó,la Font d'en Fargues,1449,Itàlia,24,1.66,Veneçuela,False
+7054,0801907054,Horta-Guinardó,la Font d'en Fargues,1688,Itàlia,26,1.54,Argentina,False
+7055,0801907055,Horta-Guinardó,la Font d'en Fargues,1226,Itàlia,11,0.9,Hondures,False
+7056,0801907056,Horta-Guinardó,la Font d'en Fargues,1260,Itàlia,34,2.7,Argentina,False
+7057,0801907057,Horta-Guinardó,la Font d'en Fargues,1490,Itàlia,16,1.07,Perú,False
+7058,0801907058,Horta-Guinardó,la Font d'en Fargues,1385,Itàlia,20,1.44,Argentina,False
+7059,0801907059,Horta-Guinardó,el Carmel,1426,Itàlia,52,3.65,Argentina,False
+7060,0801907060,Horta-Guinardó,el Carmel,1900,Itàlia,43,2.26,Equador,False
+7061,0801907061,Horta-Guinardó,el Carmel,1403,Hondures,23,1.64,Hondures,True
+7062,0801907062,Horta-Guinardó,el Carmel,1355,Itàlia,34,2.51,Hondures,False
+7063,0801907063,Horta-Guinardó,el Carmel,1462,Colòmbia,45,3.08,Colòmbia,True
+7064,0801907064,Horta-Guinardó,el Carmel,1685,Hondures,50,2.97,Hondures,True
+7065,0801907065,Horta-Guinardó,el Carmel,1856,Hondures,63,3.39,Colòmbia,False
+7066,0801907066,Horta-Guinardó,el Carmel,1918,Hondures,60,3.13,Hondures,True
+7067,0801907067,Horta-Guinardó,el Carmel,1654,Hondures,59,3.57,Hondures,True
+7068,0801907068,Horta-Guinardó,el Carmel,1385,Colòmbia,58,4.19,Colòmbia,True
+7069,0801907069,Horta-Guinardó,el Carmel,1540,Perú,53,3.44,Perú,True
+7070,0801907070,Horta-Guinardó,el Carmel,1483,Colòmbia,45,3.03,Equador,False
+7071,0801907071,Horta-Guinardó,el Carmel,1356,Hondures,24,1.77,Equador,False
+7072,0801907072,Horta-Guinardó,el Carmel,1471,Veneçuela,32,2.18,Veneçuela,True
+7073,0801907073,Horta-Guinardó,el Carmel,1181,Pakistan,30,2.54,Colòmbia,False
+7074,0801907074,Horta-Guinardó,el Carmel,1761,Perú,39,2.21,Equador,False
+7075,0801907075,Horta-Guinardó,el Carmel,1282,Colòmbia,61,4.76,Colòmbia,True
+7076,0801907076,Horta-Guinardó,el Carmel,1495,Colòmbia,39,2.61,Bolívia,False
+7077,0801907077,Horta-Guinardó,el Carmel,1323,Pakistan,46,3.48,Pakistan,True
+7078,0801907078,Horta-Guinardó,el Carmel,1515,Colòmbia,47,3.1,Colòmbia,True
+7079,0801907079,Horta-Guinardó,el Carmel,1573,Colòmbia,70,4.45,Colòmbia,True
+7080,0801907080,Horta-Guinardó,el Carmel,1770,Itàlia,41,2.32,Perú,False
+7081,0801907081,Horta-Guinardó,la Teixonera,1948,Colòmbia,52,2.67,Colòmbia,True
+7082,0801907082,Horta-Guinardó,la Teixonera,1375,Colòmbia,45,3.27,Colòmbia,True
+7083,0801907083,Horta-Guinardó,la Teixonera,1416,Perú,50,3.53,Perú,True
+7084,0801907084,Horta-Guinardó,la Teixonera,1439,Colòmbia,39,2.71,Veneçuela,False
+7085,0801907085,Horta-Guinardó,la Teixonera,1326,Veneçuela,32,2.41,Veneçuela,True
+7086,0801907086,Horta-Guinardó,la Teixonera,1602,Perú,55,3.43,Perú,True
+7087,0801907087,Horta-Guinardó,la Teixonera,1784,Veneçuela,42,2.35,Veneçuela,True
+7088,0801907088,Horta-Guinardó,la Teixonera,1837,Colòmbia,38,2.07,Veneçuela,False
+7089,0801907089,Horta-Guinardó,Sant Genís dels Agudells,1432,Itàlia,39,2.72,Veneçuela,False
+7090,0801907090,Horta-Guinardó,Sant Genís dels Agudells,1643,Perú,38,2.31,Perú,True
+7091,0801907091,Horta-Guinardó,Sant Genís dels Agudells,1334,Perú,35,2.62,Perú,True
+7092,0801907092,Horta-Guinardó,Sant Genís dels Agudells,1627,Colòmbia,89,5.47,Perú,False
+7093,0801907093,Horta-Guinardó,Sant Genís dels Agudells,1851,Colòmbia,66,3.57,Colòmbia,True
+7094,0801907094,Horta-Guinardó,Montbau,1331,Colòmbia,44,3.31,Colòmbia,True
+7095,0801907095,Horta-Guinardó,Montbau,1636,Colòmbia,46,2.81,Colòmbia,True
+7096,0801907096,Horta-Guinardó,Montbau,1509,Colòmbia,37,2.45,Perú,False
+7097,0801907097,Horta-Guinardó,Montbau,876,Itàlia,20,2.28,Veneçuela,False
+7098,0801907098,Horta-Guinardó,la Vall d'Hebron,2226,Itàlia,24,1.08,Colòmbia,False
+7099,0801907099,Horta-Guinardó,la Vall d'Hebron,1038,Colòmbia,18,1.73,Colòmbia,True
+7100,0801907100,Horta-Guinardó,la Vall d'Hebron,1236,Colòmbia,21,1.7,Veneçuela,False
+7101,0801907101,Horta-Guinardó,la Vall d'Hebron,1587,Veneçuela,41,2.58,Perú,False
+7102,0801907102,Horta-Guinardó,la Clota,1123,Paraguai,20,1.78,Colòmbia,False
+7103,0801907103,Horta-Guinardó,Horta,1652,Corea del Sud,68,4.12,Hondures,False
+7104,0801907104,Horta-Guinardó,Horta,1644,"Marroc, el",44,2.68,"Marroc, el",True
+7105,0801907105,Horta-Guinardó,Horta,1148,Xina,16,1.39,Perú,False
+7106,0801907106,Horta-Guinardó,Horta,1234,Itàlia,19,1.54,Perú,False
+7107,0801907107,Horta-Guinardó,Horta,1171,Colòmbia,12,1.02,Colòmbia,True
+7108,0801907108,Horta-Guinardó,Horta,1265,Colòmbia,20,1.58,Colòmbia,True
+7109,0801907109,Horta-Guinardó,Horta,1691,Colòmbia,36,2.13,Colòmbia,True
+7110,0801907110,Horta-Guinardó,Horta,1056,Perú,13,1.23,Perú,True
+7111,0801907111,Horta-Guinardó,Horta,944,Colòmbia,10,1.06,Argentina,False
+7112,0801907112,Horta-Guinardó,Horta,1341,Perú,29,2.16,Perú,True
+7113,0801907113,Horta-Guinardó,Horta,1291,Colòmbia,30,2.32,Colòmbia,True
+7114,0801907114,Horta-Guinardó,Horta,1271,Colòmbia,20,1.57,Colòmbia,True
+7115,0801907115,Horta-Guinardó,Horta,1098,França,11,1.0,Veneçuela,False
+7116,0801907116,Horta-Guinardó,Horta,1559,Itàlia,25,1.6,Argentina,False
+7117,0801907117,Horta-Guinardó,Horta,4580,Hondures,26,0.57,Hondures,True
+7118,0801907118,Horta-Guinardó,Horta,1314,Itàlia,30,2.28,Perú,False
+7119,0801907119,Horta-Guinardó,Horta,1404,Pakistan,35,2.49,Equador,False
+7120,0801907120,Horta-Guinardó,Horta,1266,Colòmbia,41,3.24,Perú,False
+7121,0801907121,Horta-Guinardó,Horta,1268,Colòmbia,45,3.55,Colòmbia,True
+7122,0801907122,Horta-Guinardó,Horta,1431,Veneçuela,30,2.1,Colòmbia,False
+7123,0801907123,Horta-Guinardó,Horta,1488,Colòmbia,32,2.15,Colòmbia,True
+8001,0801908001,Nou Barris,Vilapicina i la Torre Llobeta,1264,Veneçuela,28,2.22,Perú,False
+8002,0801908002,Nou Barris,Vilapicina i la Torre Llobeta,1351,Hondures,32,2.37,Perú,False
+8003,0801908003,Nou Barris,Vilapicina i la Torre Llobeta,1287,Hondures,30,2.33,Hondures,True
+8004,0801908004,Nou Barris,Vilapicina i la Torre Llobeta,1537,Colòmbia,54,3.51,Colòmbia,True
+8005,0801908005,Nou Barris,Vilapicina i la Torre Llobeta,1138,Pakistan,17,1.49,Equador,False
+8006,0801908006,Nou Barris,Vilapicina i la Torre Llobeta,1709,Colòmbia,40,2.34,Perú,False
+8007,0801908007,Nou Barris,Vilapicina i la Torre Llobeta,1201,Colòmbia,25,2.08,Colòmbia,True
+8008,0801908008,Nou Barris,Vilapicina i la Torre Llobeta,1640,Perú,32,1.95,Perú,True
+8009,0801908009,Nou Barris,Vilapicina i la Torre Llobeta,1797,Xina,49,2.73,Argentina,False
+8010,0801908010,Nou Barris,Vilapicina i la Torre Llobeta,1141,Hondures,20,1.75,Hondures,True
+8011,0801908011,Nou Barris,Vilapicina i la Torre Llobeta,1207,Itàlia,27,2.24,Argentina,False
+8012,0801908012,Nou Barris,Vilapicina i la Torre Llobeta,1299,Colòmbia,24,1.85,Colòmbia,True
+8013,0801908013,Nou Barris,Vilapicina i la Torre Llobeta,1221,Colòmbia,34,2.78,Colòmbia,True
+8014,0801908014,Nou Barris,Vilapicina i la Torre Llobeta,1279,Colòmbia,58,4.53,Colòmbia,True
+8015,0801908015,Nou Barris,Vilapicina i la Torre Llobeta,1531,Colòmbia,65,4.25,Colòmbia,True
+8016,0801908016,Nou Barris,Vilapicina i la Torre Llobeta,1215,Xina,40,3.29,Perú,False
+8017,0801908017,Nou Barris,Vilapicina i la Torre Llobeta,1338,Colòmbia,30,2.24,Colòmbia,True
+8018,0801908018,Nou Barris,Vilapicina i la Torre Llobeta,1493,Xina,68,4.55,Perú,False
+8019,0801908019,Nou Barris,Vilapicina i la Torre Llobeta,1828,Xina,59,3.23,Equador,False
+8020,0801908020,Nou Barris,Porta,1477,Perú,54,3.66,Perú,True
+8021,0801908021,Nou Barris,Porta,1476,Colòmbia,26,1.76,Perú,False
+8022,0801908022,Nou Barris,Porta,1246,Colòmbia,37,2.97,Colòmbia,True
+8023,0801908023,Nou Barris,Porta,1477,Hondures,33,2.23,Perú,False
+8024,0801908024,Nou Barris,Porta,1403,Perú,41,2.92,Perú,True
+8025,0801908025,Nou Barris,Porta,1329,Colòmbia,39,2.93,Perú,False
+8026,0801908026,Nou Barris,Porta,1466,Perú,47,3.21,Perú,True
+8027,0801908027,Nou Barris,Porta,1466,Hondures,27,1.84,Hondures,True
+8028,0801908028,Nou Barris,Porta,1079,Hondures,22,2.04,Perú,False
+8029,0801908029,Nou Barris,Porta,1511,Colòmbia,33,2.18,"Marroc, el",False
+8030,0801908030,Nou Barris,Porta,1492,Colòmbia,43,2.88,Colòmbia,True
+8031,0801908031,Nou Barris,Porta,1295,Hondures,23,1.78,Colòmbia,False
+8032,0801908032,Nou Barris,Porta,1287,Perú,41,3.19,Perú,True
+8033,0801908033,Nou Barris,Porta,1518,Hondures,39,2.57,Perú,False
+8034,0801908034,Nou Barris,Porta,1334,Hondures,72,5.4,Hondures,True
+8035,0801908035,Nou Barris,Porta,7056,Colòmbia,33,0.47,Veneçuela,False
+8036,0801908036,Nou Barris,Porta,1647,Hondures,51,3.1,Perú,False
+8037,0801908037,Nou Barris,Porta,1637,Hondures,55,3.36,Perú,False
+8038,0801908038,Nou Barris,el Turó de la Peira,1721,Hondures,48,2.79,Perú,False
+8039,0801908039,Nou Barris,el Turó de la Peira,1691,Colòmbia,50,2.96,Perú,False
+8040,0801908040,Nou Barris,el Turó de la Peira,2025,Colòmbia,50,2.47,Colòmbia,True
+8041,0801908041,Nou Barris,el Turó de la Peira,2742,Colòmbia,132,4.81,República Dominicana,False
+8042,0801908042,Nou Barris,el Turó de la Peira,1334,Colòmbia,47,3.52,Colòmbia,True
+8043,0801908043,Nou Barris,el Turó de la Peira,1117,Colòmbia,24,2.15,Colòmbia,True
+8044,0801908044,Nou Barris,el Turó de la Peira,1424,Perú,38,2.67,República Dominicana,False
+8045,0801908045,Nou Barris,el Turó de la Peira,1894,Colòmbia,79,4.17,Bolívia,False
+8046,0801908046,Nou Barris,el Turó de la Peira,1636,Colòmbia,61,3.73,Colòmbia,True
+8047,0801908047,Nou Barris,el Turó de la Peira,1785,Hondures,64,3.59,República Dominicana,False
+8048,0801908048,Nou Barris,Can Peguera,955,"Marroc, el",25,2.62,"Marroc, el",True
+8049,0801908049,Nou Barris,Can Peguera,1167,"Marroc, el",9,0.77,Perú,False
+8050,0801908050,Nou Barris,la Guineueta,1364,Colòmbia,14,1.03,Colòmbia,True
+8051,0801908051,Nou Barris,la Guineueta,1340,Perú,21,1.57,Perú,True
+8052,0801908052,Nou Barris,la Guineueta,927,Perú,20,2.16,Perú,True
+8053,0801908053,Nou Barris,la Guineueta,1125,Hondures,19,1.69,Hondures,True
+8054,0801908054,Nou Barris,la Guineueta,1694,Hondures,27,1.59,Perú,False
+8055,0801908055,Nou Barris,la Guineueta,1798,Colòmbia,15,0.83,Colòmbia,True
+8056,0801908056,Nou Barris,la Guineueta,1588,Armènia,32,2.02,Perú,False
+8057,0801908057,Nou Barris,la Guineueta,1392,Xina,33,2.37,Hondures,False
+8058,0801908058,Nou Barris,la Guineueta,1698,Hondures,33,1.94,Hondures,True
+8059,0801908059,Nou Barris,la Guineueta,1048,Colòmbia,21,2.0,Perú,False
+8060,0801908060,Nou Barris,Canyelles,1240,Geòrgia,18,1.45,Equador,False
+8061,0801908061,Nou Barris,Canyelles,1648,Colòmbia,30,1.82,Colòmbia,True
+8062,0801908062,Nou Barris,Canyelles,1131,Veneçuela,12,1.06,Veneçuela,True
+8063,0801908063,Nou Barris,Canyelles,1075,Xina,15,1.4,Hondures,False
+8064,0801908064,Nou Barris,Canyelles,1811,Hondures,35,1.93,Hondures,True
+8065,0801908065,Nou Barris,les Roquetes,1868,Hondures,132,7.07,Hondures,True
+8066,0801908066,Nou Barris,les Roquetes,1742,Hondures,67,3.85,Hondures,True
+8067,0801908067,Nou Barris,les Roquetes,1987,Hondures,85,4.28,Hondures,True
+8068,0801908068,Nou Barris,les Roquetes,2039,Hondures,121,5.93,Hondures,True
+8069,0801908069,Nou Barris,les Roquetes,1668,Hondures,81,4.86,Hondures,True
+8070,0801908070,Nou Barris,les Roquetes,1602,Hondures,94,5.87,Hondures,True
+8071,0801908071,Nou Barris,les Roquetes,1795,Hondures,76,4.23,Hondures,True
+8072,0801908072,Nou Barris,les Roquetes,1235,Hondures,41,3.32,Hondures,True
+8073,0801908073,Nou Barris,les Roquetes,1998,Hondures,145,7.26,Hondures,True
+8074,0801908074,Nou Barris,les Roquetes,1659,Hondures,98,5.91,Hondures,True
+8075,0801908075,Nou Barris,Verdun,2022,Hondures,73,3.61,Hondures,True
+8076,0801908076,Nou Barris,Verdun,1672,Hondures,49,2.93,Hondures,True
+8077,0801908077,Nou Barris,Verdun,1440,"Marroc, el",26,1.81,"Marroc, el",True
+8078,0801908078,Nou Barris,Verdun,1720,Hondures,99,5.76,Hondures,True
+8079,0801908079,Nou Barris,Verdun,1527,Hondures,62,4.06,Hondures,True
+8080,0801908080,Nou Barris,Verdun,1647,Hondures,77,4.68,Hondures,True
+8081,0801908081,Nou Barris,Verdun,1747,Hondures,144,8.24,Hondures,True
+8082,0801908082,Nou Barris,Verdun,1731,Hondures,79,4.56,Hondures,True
+8083,0801908083,Nou Barris,la Prosperitat,1387,Colòmbia,58,4.18,Colòmbia,True
+8084,0801908084,Nou Barris,la Prosperitat,1193,Hondures,33,2.77,Hondures,True
+8085,0801908085,Nou Barris,la Prosperitat,1605,Colòmbia,47,2.93,Equador,False
+8086,0801908086,Nou Barris,la Prosperitat,1798,Hondures,74,4.12,Hondures,True
+8087,0801908087,Nou Barris,la Prosperitat,1361,Hondures,57,4.19,Hondures,True
+8088,0801908088,Nou Barris,la Prosperitat,1334,Hondures,45,3.37,Hondures,True
+8089,0801908089,Nou Barris,la Prosperitat,1220,Hondures,34,2.79,Hondures,True
+8090,0801908090,Nou Barris,la Prosperitat,1335,Hondures,33,2.47,Equador,False
+8091,0801908091,Nou Barris,la Prosperitat,1462,Perú,36,2.46,Perú,True
+8092,0801908092,Nou Barris,la Prosperitat,982,Hondures,19,1.93,Equador,False
+8093,0801908093,Nou Barris,la Prosperitat,1354,Colòmbia,38,2.81,Equador,False
+8094,0801908094,Nou Barris,la Prosperitat,1475,Perú,28,1.9,Perú,True
+8095,0801908095,Nou Barris,la Prosperitat,1165,Xina,38,3.26,Equador,False
+8096,0801908096,Nou Barris,la Prosperitat,1525,Hondures,44,2.89,Hondures,True
+8097,0801908097,Nou Barris,la Prosperitat,1367,Hondures,44,3.22,Colòmbia,False
+8098,0801908098,Nou Barris,la Prosperitat,1341,Hondures,39,2.91,Equador,False
+8099,0801908099,Nou Barris,la Prosperitat,1515,Colòmbia,49,3.23,Hondures,False
+8100,0801908100,Nou Barris,la Prosperitat,1349,Índia,38,2.82,Hondures,False
+8101,0801908101,Nou Barris,la Prosperitat,1765,Hondures,43,2.44,Hondures,True
+8102,0801908102,Nou Barris,la Prosperitat,1629,Hondures,67,4.11,Hondures,True
+8103,0801908103,Nou Barris,la Trinitat Nova,1871,Hondures,101,5.4,Hondures,True
+8104,0801908104,Nou Barris,la Trinitat Nova,1379,Pakistan,55,3.99,Pakistan,True
+8105,0801908105,Nou Barris,la Trinitat Nova,1531,Pakistan,50,3.27,Pakistan,True
+8106,0801908106,Nou Barris,la Trinitat Nova,1432,Pakistan,45,3.14,Pakistan,True
+8107,0801908107,Nou Barris,la Trinitat Nova,1915,Pakistan,31,1.62,Equador,False
+8108,0801908108,Nou Barris,Torre Baró,2271,"Marroc, el",105,4.62,"Marroc, el",True
+8109,0801908109,Nou Barris,Torre Baró,965,Colòmbia,16,1.66,"Marroc, el",False
+8110,0801908110,Nou Barris,Ciutat Meridiana,2092,"Marroc, el",137,6.55,"Marroc, el",True
+8111,0801908111,Nou Barris,Ciutat Meridiana,1794,Hondures,103,5.74,Hondures,True
+8112,0801908112,Nou Barris,Ciutat Meridiana,1896,Hondures,97,5.12,Hondures,True
+8113,0801908113,Nou Barris,Ciutat Meridiana,1853,Hondures,96,5.18,Hondures,True
+8114,0801908114,Nou Barris,Ciutat Meridiana,2029,Pakistan,103,5.08,Hondures,False
+8115,0801908115,Nou Barris,Ciutat Meridiana,1829,Pakistan,110,6.01,Pakistan,True
+8116,0801908116,Nou Barris,Vallbona,1440,Perú,29,2.01,Perú,True
+8215,0801908215,Nou Barris,la Guineueta,1642,Itàlia,41,2.5,Veneçuela,False
+9001,0801909001,Sant Andreu,la Trinitat Vella,2835,Pakistan,240,8.47,Pakistan,True
+9002,0801909002,Sant Andreu,la Trinitat Vella,2313,Pakistan,193,8.34,Pakistan,True
+9003,0801909003,Sant Andreu,la Trinitat Vella,2302,Pakistan,159,6.91,Pakistan,True
+9004,0801909004,Sant Andreu,la Trinitat Vella,1837,Pakistan,70,3.81,Pakistan,True
+9005,0801909005,Sant Andreu,la Trinitat Vella,2019,"Marroc, el",58,2.87,"Marroc, el",True
+9006,0801909006,Sant Andreu,Baró de Viver,1322,"Marroc, el",34,2.57,"Marroc, el",True
+9007,0801909007,Sant Andreu,Baró de Viver,1346,"Marroc, el",34,2.53,"Marroc, el",True
+9008,0801909008,Sant Andreu,el Bon Pastor,1914,Xina,34,1.78,Veneçuela,False
+9009,0801909009,Sant Andreu,el Bon Pastor,1419,Hondures,20,1.41,Perú,False
+9010,0801909010,Sant Andreu,el Bon Pastor,1807,Xina,21,1.16,Equador,False
+9011,0801909011,Sant Andreu,el Bon Pastor,1988,Veneçuela,44,2.21,Veneçuela,True
+9013,0801909013,Sant Andreu,el Bon Pastor,2168,Pakistan,64,2.95,Equador,False
+9014,0801909014,Sant Andreu,el Bon Pastor,4527,Perú,43,0.95,Equador,False
+9015,0801909015,Sant Andreu,el Bon Pastor,2046,Veneçuela,68,3.32,Veneçuela,True
+9016,0801909016,Sant Andreu,Sant Andreu,1261,Perú,17,1.35,Perú,True
+9017,0801909017,Sant Andreu,Sant Andreu,1569,Perú,25,1.59,Equador,False
+9018,0801909018,Sant Andreu,Sant Andreu,1449,Pakistan,17,1.17,Veneçuela,False
+9019,0801909019,Sant Andreu,Sant Andreu,2618,Ucraïna,33,1.26,Perú,False
+9020,0801909020,Sant Andreu,Sant Andreu,1197,Perú,27,2.26,Perú,True
+9021,0801909021,Sant Andreu,Sant Andreu,1408,Itàlia,29,2.06,Veneçuela,False
+9022,0801909022,Sant Andreu,Sant Andreu,1238,Colòmbia,23,1.86,Colòmbia,True
+9023,0801909023,Sant Andreu,Sant Andreu,1210,Itàlia,14,1.16,Argentina,False
+9024,0801909024,Sant Andreu,Sant Andreu,1218,Itàlia,22,1.81,Colòmbia,False
+9025,0801909025,Sant Andreu,Sant Andreu,1232,Hondures,16,1.3,Hondures,True
+9026,0801909026,Sant Andreu,Sant Andreu,1535,Xina,27,1.76,Argentina,False
+9027,0801909027,Sant Andreu,Sant Andreu,1308,Perú,15,1.15,Perú,True
+9028,0801909028,Sant Andreu,Sant Andreu,1515,Itàlia,10,0.66,Perú,False
+9029,0801909029,Sant Andreu,Sant Andreu,1076,Geòrgia,20,1.86,Perú,False
+9030,0801909030,Sant Andreu,Sant Andreu,1465,Itàlia,20,1.37,Perú,False
+9031,0801909031,Sant Andreu,Sant Andreu,1178,"Marroc, el",17,1.44,"Marroc, el",True
+9032,0801909032,Sant Andreu,Sant Andreu,2499,"Marroc, el",52,2.08,"Marroc, el",True
+9033,0801909033,Sant Andreu,Sant Andreu,3365,Colòmbia,79,2.35,Colòmbia,True
+9034,0801909034,Sant Andreu,Sant Andreu,1467,Hondures,42,2.86,Hondures,True
+9035,0801909035,Sant Andreu,Sant Andreu,1612,Perú,35,2.17,Perú,True
+9036,0801909036,Sant Andreu,Sant Andreu,1504,Colòmbia,23,1.53,Perú,False
+9037,0801909037,Sant Andreu,Sant Andreu,1743,Mali,55,3.16,Mali,True
+9038,0801909038,Sant Andreu,Sant Andreu,1751,Xina,28,1.6,Perú,False
+9039,0801909039,Sant Andreu,Sant Andreu,1558,Colòmbia,28,1.8,Colòmbia,True
+9040,0801909040,Sant Andreu,Sant Andreu,1746,Xina,42,2.41,Argentina,False
+9041,0801909041,Sant Andreu,Sant Andreu,1431,Colòmbia,24,1.68,Colòmbia,True
+9042,0801909042,Sant Andreu,Sant Andreu,1299,Itàlia,27,2.08,Perú,False
+9043,0801909043,Sant Andreu,Sant Andreu,1392,Itàlia,27,1.94,Perú,False
+9044,0801909044,Sant Andreu,Sant Andreu,1593,Veneçuela,27,1.69,Perú,False
+9045,0801909045,Sant Andreu,Sant Andreu,1421,Colòmbia,20,1.41,Perú,False
+9046,0801909046,Sant Andreu,Sant Andreu,1304,Itàlia,19,1.46,Argentina,False
+9047,0801909047,Sant Andreu,Sant Andreu,1622,Itàlia,41,2.53,Argentina,False
+9048,0801909048,Sant Andreu,Sant Andreu,1344,Itàlia,17,1.26,Perú,False
+9049,0801909049,Sant Andreu,Sant Andreu,1295,Xina,32,2.47,Perú,False
+9050,0801909050,Sant Andreu,Sant Andreu,1574,Perú,36,2.29,Perú,True
+9051,0801909051,Sant Andreu,Sant Andreu,1281,Colòmbia,29,2.26,Colòmbia,True
+9052,0801909052,Sant Andreu,Sant Andreu,1244,Itàlia,24,1.93,Argentina,False
+9053,0801909053,Sant Andreu,Sant Andreu,1691,Itàlia,20,1.18,Colòmbia,False
+9054,0801909054,Sant Andreu,Sant Andreu,1109,Xina,30,2.71,Colòmbia,False
+9055,0801909055,Sant Andreu,la Sagrera,1871,Perú,85,4.54,Perú,True
+9056,0801909056,Sant Andreu,la Sagrera,1139,Xina,56,4.92,Perú,False
+9057,0801909057,Sant Andreu,la Sagrera,1843,Xina,95,5.15,Perú,False
+9058,0801909058,Sant Andreu,la Sagrera,1586,Colòmbia,36,2.27,Colòmbia,True
+9059,0801909059,Sant Andreu,la Sagrera,1446,Itàlia,37,2.56,Perú,False
+9060,0801909060,Sant Andreu,la Sagrera,1449,Perú,44,3.04,Perú,True
+9061,0801909061,Sant Andreu,la Sagrera,1838,Itàlia,49,2.67,Argentina,False
+9062,0801909062,Sant Andreu,la Sagrera,1692,Itàlia,36,2.13,Veneçuela,False
+9063,0801909063,Sant Andreu,la Sagrera,1550,Itàlia,39,2.52,Argentina,False
+9064,0801909064,Sant Andreu,la Sagrera,1183,Perú,25,2.11,Perú,True
+9065,0801909065,Sant Andreu,la Sagrera,2106,Xina,64,3.04,Perú,False
+9066,0801909066,Sant Andreu,la Sagrera,1468,Itàlia,45,3.07,Argentina,False
+9067,0801909067,Sant Andreu,la Sagrera,1496,Itàlia,37,2.47,Colòmbia,False
+9068,0801909068,Sant Andreu,la Sagrera,1579,Xina,93,5.89,Xina,True
+9069,0801909069,Sant Andreu,la Sagrera,1000,Xina,54,5.4,Xina,True
+9070,0801909070,Sant Andreu,la Sagrera,1774,Xina,115,6.48,Perú,False
+9071,0801909071,Sant Andreu,la Sagrera,1932,Xina,69,3.57,Perú,False
+9072,0801909072,Sant Andreu,la Sagrera,1547,Perú,64,4.14,Perú,True
+9073,0801909073,Sant Andreu,la Sagrera,1469,Xina,31,2.11,Perú,False
+9074,0801909074,Sant Andreu,el Congrés i els Indians,1805,Itàlia,48,2.66,Perú,False
+9075,0801909075,Sant Andreu,el Congrés i els Indians,1599,Colòmbia,69,4.32,Colòmbia,True
+9076,0801909076,Sant Andreu,el Congrés i els Indians,1565,Itàlia,28,1.79,Perú,False
+9077,0801909077,Sant Andreu,el Congrés i els Indians,1675,Xina,44,2.63,Perú,False
+9078,0801909078,Sant Andreu,el Congrés i els Indians,1545,Xina,37,2.39,Hondures,False
+9079,0801909079,Sant Andreu,el Congrés i els Indians,1687,Perú,46,2.73,Perú,True
+9080,0801909080,Sant Andreu,el Congrés i els Indians,1379,Itàlia,33,2.39,Colòmbia,False
+9081,0801909081,Sant Andreu,el Congrés i els Indians,1809,Colòmbia,48,2.65,Perú,False
+9082,0801909082,Sant Andreu,el Congrés i els Indians,2185,Colòmbia,82,3.75,Colòmbia,True
+9083,0801909083,Sant Andreu,Navas,1752,Itàlia,44,2.51,Perú,False
+9084,0801909084,Sant Andreu,Navas,1741,Itàlia,52,2.99,Argentina,False
+9085,0801909085,Sant Andreu,Navas,1785,Itàlia,55,3.08,Perú,False
+9086,0801909086,Sant Andreu,Navas,1513,Itàlia,47,3.11,Perú,False
+9087,0801909087,Sant Andreu,Navas,1303,Itàlia,38,2.92,Veneçuela,False
+9088,0801909088,Sant Andreu,Navas,2002,Itàlia,62,3.1,Perú,False
+9089,0801909089,Sant Andreu,Navas,1519,Xina,67,4.41,Xina,True
+9090,0801909090,Sant Andreu,Navas,1633,Xina,81,4.96,Perú,False
+9091,0801909091,Sant Andreu,Navas,1851,Xina,124,6.7,Xina,True
+9092,0801909092,Sant Andreu,Navas,1893,Xina,70,3.7,Perú,False
+9093,0801909093,Sant Andreu,Navas,1293,Xina,30,2.32,Perú,False
+9094,0801909094,Sant Andreu,Navas,2039,Itàlia,85,4.17,Argentina,False
+9095,0801909095,Sant Andreu,Navas,2278,Xina,78,3.42,Colòmbia,False
+9156,0801909156,Sant Andreu,la Sagrera,1267,Colòmbia,47,3.71,Colòmbia,True
+10001,0801910001,Sant Martí,el Camp de l'Arpa del Clot,1653,Itàlia,67,4.05,Perú,False
+10002,0801910002,Sant Martí,el Camp de l'Arpa del Clot,1937,Itàlia,90,4.65,Argentina,False
+10003,0801910003,Sant Martí,el Camp de l'Arpa del Clot,1632,Itàlia,76,4.66,Argentina,False
+10004,0801910004,Sant Martí,el Camp de l'Arpa del Clot,1609,Itàlia,63,3.92,Argentina,False
+10005,0801910005,Sant Martí,el Camp de l'Arpa del Clot,1594,Itàlia,27,1.69,Argentina,False
+10006,0801910006,Sant Martí,el Camp de l'Arpa del Clot,1898,Itàlia,69,3.64,Argentina,False
+10007,0801910007,Sant Martí,el Camp de l'Arpa del Clot,1354,Itàlia,45,3.32,Argentina,False
+10008,0801910008,Sant Martí,el Camp de l'Arpa del Clot,1791,Itàlia,85,4.75,Argentina,False
+10009,0801910009,Sant Martí,el Camp de l'Arpa del Clot,1683,Itàlia,88,5.23,Argentina,False
+10010,0801910010,Sant Martí,el Camp de l'Arpa del Clot,1792,Itàlia,82,4.58,Argentina,False
+10011,0801910011,Sant Martí,el Camp de l'Arpa del Clot,1251,Itàlia,70,5.6,Brasil,False
+10012,0801910012,Sant Martí,el Camp de l'Arpa del Clot,1768,Itàlia,59,3.34,Argentina,False
+10013,0801910013,Sant Martí,el Camp de l'Arpa del Clot,1438,Itàlia,52,3.62,Perú,False
+10014,0801910014,Sant Martí,el Camp de l'Arpa del Clot,1408,Itàlia,106,7.53,Argentina,False
+10015,0801910015,Sant Martí,el Camp de l'Arpa del Clot,2043,Itàlia,98,4.8,Argentina,False
+10016,0801910016,Sant Martí,el Camp de l'Arpa del Clot,1288,Xina,40,3.11,Argentina,False
+10017,0801910017,Sant Martí,el Camp de l'Arpa del Clot,1672,Itàlia,71,4.25,Argentina,False
+10018,0801910018,Sant Martí,el Camp de l'Arpa del Clot,1474,Itàlia,86,5.83,Argentina,False
+10019,0801910019,Sant Martí,el Camp de l'Arpa del Clot,1589,Itàlia,49,3.08,Argentina,False
+10020,0801910020,Sant Martí,el Camp de l'Arpa del Clot,1507,Itàlia,51,3.38,Perú,False
+10021,0801910021,Sant Martí,el Camp de l'Arpa del Clot,1319,Itàlia,46,3.49,Argentina,False
+10022,0801910022,Sant Martí,el Camp de l'Arpa del Clot,1373,Itàlia,55,4.01,Perú,False
+10023,0801910023,Sant Martí,el Camp de l'Arpa del Clot,1475,Itàlia,62,4.2,Perú,False
+10024,0801910024,Sant Martí,el Camp de l'Arpa del Clot,1575,Itàlia,72,4.57,Argentina,False
+10025,0801910025,Sant Martí,el Camp de l'Arpa del Clot,1400,Itàlia,70,5.0,Argentina,False
+10026,0801910026,Sant Martí,el Clot,1723,Itàlia,62,3.6,Colòmbia,False
+10027,0801910027,Sant Martí,el Clot,1549,Itàlia,51,3.29,Veneçuela,False
+10028,0801910028,Sant Martí,el Clot,1808,Itàlia,57,3.15,Colòmbia,False
+10029,0801910029,Sant Martí,el Clot,1429,Itàlia,40,2.8,Perú,False
+10030,0801910030,Sant Martí,el Clot,1775,Itàlia,53,2.99,Perú,False
+10031,0801910031,Sant Martí,el Clot,1584,Itàlia,64,4.04,Argentina,False
+10032,0801910032,Sant Martí,el Clot,1314,Itàlia,56,4.26,Argentina,False
+10033,0801910033,Sant Martí,el Clot,825,Xina,11,1.33,França,False
+10034,0801910034,Sant Martí,el Clot,1619,Itàlia,35,2.16,Argentina,False
+10035,0801910035,Sant Martí,el Clot,1911,Itàlia,29,1.52,Colòmbia,False
+10036,0801910036,Sant Martí,el Clot,1414,Itàlia,55,3.89,Argentina,False
+10037,0801910037,Sant Martí,el Clot,1105,Itàlia,46,4.16,Argentina,False
+10038,0801910038,Sant Martí,el Clot,1659,Itàlia,113,6.81,Argentina,False
+10039,0801910039,Sant Martí,el Clot,1888,Itàlia,91,4.82,Argentina,False
+10040,0801910040,Sant Martí,el Clot,1931,Itàlia,99,5.13,Argentina,False
+10041,0801910041,Sant Martí,el Clot,1620,Itàlia,84,5.19,Argentina,False
+10042,0801910042,Sant Martí,el Parc i la Llacuna del Poblenou,3713,Itàlia,157,4.23,Argentina,False
+10043,0801910043,Sant Martí,el Parc i la Llacuna del Poblenou,3299,Itàlia,220,6.67,Argentina,False
+10044,0801910044,Sant Martí,el Parc i la Llacuna del Poblenou,1623,Itàlia,96,5.91,Argentina,False
+10045,0801910045,Sant Martí,el Parc i la Llacuna del Poblenou,1262,Itàlia,45,3.57,Argentina,False
+10046,0801910046,Sant Martí,el Parc i la Llacuna del Poblenou,1261,Itàlia,64,5.08,Argentina,False
+10047,0801910047,Sant Martí,el Parc i la Llacuna del Poblenou,2092,Itàlia,90,4.3,Argentina,False
+10048,0801910048,Sant Martí,el Parc i la Llacuna del Poblenou,1624,Itàlia,83,5.11,Argentina,False
+10049,0801910049,Sant Martí,el Parc i la Llacuna del Poblenou,1214,Itàlia,62,5.11,Argentina,False
+10050,0801910050,Sant Martí,el Parc i la Llacuna del Poblenou,1546,Itàlia,55,3.56,Argentina,False
+10051,0801910051,Sant Martí,la Vila Olímpica del Poblenou,1687,Itàlia,108,6.4,Argentina,False
+10052,0801910052,Sant Martí,la Vila Olímpica del Poblenou,2435,Itàlia,137,5.63,Argentina,False
+10053,0801910053,Sant Martí,la Vila Olímpica del Poblenou,1669,Itàlia,63,3.77,Argentina,False
+10054,0801910054,Sant Martí,la Vila Olímpica del Poblenou,946,Itàlia,40,4.23,Argentina,False
+10055,0801910055,Sant Martí,la Vila Olímpica del Poblenou,2554,Itàlia,79,3.09,Argentina,False
+10056,0801910056,Sant Martí,el Poblenou,1875,Itàlia,146,7.79,Argentina,False
+10057,0801910057,Sant Martí,el Poblenou,1456,Itàlia,91,6.25,Argentina,False
+10058,0801910058,Sant Martí,el Poblenou,1201,Itàlia,74,6.16,Argentina,False
+10059,0801910059,Sant Martí,el Poblenou,1837,Itàlia,108,5.88,Argentina,False
+10060,0801910060,Sant Martí,el Poblenou,1713,Itàlia,119,6.95,Argentina,False
+10061,0801910061,Sant Martí,el Poblenou,1737,Itàlia,73,4.2,Argentina,False
+10062,0801910062,Sant Martí,el Poblenou,1484,Itàlia,59,3.98,Argentina,False
+10063,0801910063,Sant Martí,el Poblenou,1329,Itàlia,63,4.74,Argentina,False
+10064,0801910064,Sant Martí,el Poblenou,1744,Itàlia,111,6.36,Argentina,False
+10065,0801910065,Sant Martí,el Poblenou,1649,Itàlia,75,4.55,Argentina,False
+10066,0801910066,Sant Martí,el Poblenou,2077,Itàlia,98,4.72,Argentina,False
+10067,0801910067,Sant Martí,el Poblenou,1856,Itàlia,80,4.31,Argentina,False
+10068,0801910068,Sant Martí,el Poblenou,1610,Itàlia,52,3.23,Argentina,False
+10069,0801910069,Sant Martí,el Poblenou,2881,Itàlia,122,4.23,Argentina,False
+10070,0801910070,Sant Martí,el Poblenou,1673,Itàlia,111,6.63,Argentina,False
+10071,0801910071,Sant Martí,el Poblenou,1719,Itàlia,54,3.14,Argentina,False
+10072,0801910072,Sant Martí,el Poblenou,2075,Itàlia,114,5.49,Argentina,False
+10073,0801910073,Sant Martí,el Poblenou,1463,Itàlia,59,4.03,Argentina,False
+10074,0801910074,Sant Martí,el Poblenou,1803,Itàlia,102,5.66,Argentina,False
+10075,0801910075,Sant Martí,el Poblenou,1539,Itàlia,78,5.07,Argentina,False
+10076,0801910076,Sant Martí,Diagonal Mar i el Front Marítim del Poblenou,2283,Itàlia,60,2.63,Rússia,False
+10077,0801910077,Sant Martí,Diagonal Mar i el Front Marítim del Poblenou,1841,Itàlia,83,4.51,Argentina,False
+10078,0801910078,Sant Martí,Diagonal Mar i el Front Marítim del Poblenou,2437,Itàlia,98,4.02,Rússia,False
+10079,0801910079,Sant Martí,Diagonal Mar i el Front Marítim del Poblenou,1668,Itàlia,52,3.12,Argentina,False
+10080,0801910080,Sant Martí,Diagonal Mar i el Front Marítim del Poblenou,2514,Rússia,196,7.8,Rússia,True
+10081,0801910081,Sant Martí,el Besòs i el Maresme,2297,Pakistan,91,3.96,Pakistan,True
+10082,0801910082,Sant Martí,el Besòs i el Maresme,2280,Pakistan,305,13.38,Pakistan,True
+10083,0801910083,Sant Martí,el Besòs i el Maresme,2382,Pakistan,511,21.45,Pakistan,True
+10084,0801910084,Sant Martí,el Besòs i el Maresme,1712,Pakistan,135,7.89,Pakistan,True
+10085,0801910085,Sant Martí,el Besòs i el Maresme,2241,Pakistan,315,14.06,Pakistan,True
+10086,0801910086,Sant Martí,el Besòs i el Maresme,2121,Pakistan,211,9.95,Pakistan,True
+10087,0801910087,Sant Martí,el Besòs i el Maresme,1960,Pakistan,194,9.9,Pakistan,True
+10088,0801910088,Sant Martí,el Besòs i el Maresme,1677,Xina,46,2.74,Perú,False
+10089,0801910089,Sant Martí,el Besòs i el Maresme,7335,Pakistan,100,1.36,Pakistan,True
+10090,0801910090,Sant Martí,el Besòs i el Maresme,1539,Xina,69,4.48,Pakistan,False
+10091,0801910091,Sant Martí,el Besòs i el Maresme,2044,Xina,60,2.94,Colòmbia,False
+10092,0801910092,Sant Martí,el Besòs i el Maresme,1466,Xina,47,3.21,Xina,True
+10093,0801910093,Sant Martí,el Besòs i el Maresme,1635,Rússia,39,2.39,Rússia,True
+10094,0801910094,Sant Martí,Provençals del Poblenou,3664,Itàlia,187,5.1,Argentina,False
+10095,0801910095,Sant Martí,Provençals del Poblenou,1464,Itàlia,60,4.1,Argentina,False
+10096,0801910096,Sant Martí,Provençals del Poblenou,1663,Itàlia,73,4.39,Argentina,False
+10097,0801910097,Sant Martí,Provençals del Poblenou,1572,Itàlia,55,3.5,Argentina,False
+10098,0801910098,Sant Martí,Provençals del Poblenou,1719,Itàlia,45,2.62,Argentina,False
+10099,0801910099,Sant Martí,Provençals del Poblenou,1117,"Marroc, el",26,2.33,"Marroc, el",True
+10100,0801910100,Sant Martí,Provençals del Poblenou,1802,Itàlia,57,3.16,Perú,False
+10101,0801910101,Sant Martí,Provençals del Poblenou,1797,Itàlia,88,4.9,Veneçuela,False
+10102,0801910102,Sant Martí,Provençals del Poblenou,2663,Itàlia,56,2.1,Argentina,False
+10103,0801910103,Sant Martí,Provençals del Poblenou,2177,Xina,61,2.8,Perú,False
+10104,0801910104,Sant Martí,Provençals del Poblenou,1526,Itàlia,17,1.11,Argentina,False
+10105,0801910105,Sant Martí,Sant Martí de Provençals,2135,Xina,60,2.81,Xina,True
+10106,0801910106,Sant Martí,Sant Martí de Provençals,1044,Xina,58,5.56,Xina,True
+10107,0801910107,Sant Martí,Sant Martí de Provençals,1524,Itàlia,33,2.17,Argentina,False
+10108,0801910108,Sant Martí,Sant Martí de Provençals,1355,Itàlia,42,3.1,Argentina,False
+10109,0801910109,Sant Martí,Sant Martí de Provençals,1786,Xina,146,8.17,Xina,True
+10110,0801910110,Sant Martí,Sant Martí de Provençals,1980,Xina,100,5.05,Xina,True
+10111,0801910111,Sant Martí,Sant Martí de Provençals,1320,Xina,71,5.38,Xina,True
+10112,0801910112,Sant Martí,Sant Martí de Provençals,1489,Itàlia,32,2.15,Argentina,False
+10113,0801910113,Sant Martí,Sant Martí de Provençals,1238,Xina,59,4.77,Xina,True
+10114,0801910114,Sant Martí,Sant Martí de Provençals,1606,Xina,159,9.9,Xina,True
+10115,0801910115,Sant Martí,Sant Martí de Provençals,1440,Xina,84,5.83,Xina,True
+10116,0801910116,Sant Martí,Sant Martí de Provençals,1936,Colòmbia,53,2.74,Colòmbia,True
+10117,0801910117,Sant Martí,Sant Martí de Provençals,1286,Xina,72,5.6,Xina,True
+10118,0801910118,Sant Martí,Sant Martí de Provençals,1001,Itàlia,25,2.5,Argentina,False
+10119,0801910119,Sant Martí,Sant Martí de Provençals,1230,Veneçuela,47,3.82,Veneçuela,True
+10120,0801910120,Sant Martí,Sant Martí de Provençals,1587,Xina,92,5.8,Xina,True
+10121,0801910121,Sant Martí,Sant Martí de Provençals,1623,Xina,54,3.33,Argentina,False
+10122,0801910122,Sant Martí,Sant Martí de Provençals,1451,Xina,48,3.31,Xina,True
+10123,0801910123,Sant Martí,la Verneda i la Pau,1349,Xina,31,2.3,Argentina,False
+10124,0801910124,Sant Martí,la Verneda i la Pau,1049,Xina,33,3.15,Xina,True
+10125,0801910125,Sant Martí,la Verneda i la Pau,1112,Xina,31,2.79,Xina,True
+10126,0801910126,Sant Martí,la Verneda i la Pau,966,Xina,21,2.17,Pakistan,False
+10127,0801910127,Sant Martí,la Verneda i la Pau,1001,Itàlia,16,1.6,Perú,False
+10128,0801910128,Sant Martí,la Verneda i la Pau,1574,Itàlia,26,1.65,Colòmbia,False
+10129,0801910129,Sant Martí,la Verneda i la Pau,1124,Xina,21,1.87,Perú,False
+10130,0801910130,Sant Martí,la Verneda i la Pau,1244,Xina,45,3.62,Perú,False
+10131,0801910131,Sant Martí,la Verneda i la Pau,1002,Xina,9,0.9,Equador,False
+10132,0801910132,Sant Martí,la Verneda i la Pau,1246,Xina,43,3.45,Xina,True
+10133,0801910133,Sant Martí,la Verneda i la Pau,1769,Xina,74,4.18,Xina,True
+10134,0801910134,Sant Martí,la Verneda i la Pau,1633,Xina,64,3.92,Xina,True
+10135,0801910135,Sant Martí,la Verneda i la Pau,1198,Itàlia,31,2.59,República Dominicana,False
+10136,0801910136,Sant Martí,la Verneda i la Pau,1509,Perú,73,4.84,Perú,True
+10137,0801910137,Sant Martí,la Verneda i la Pau,1631,"Marroc, el",45,2.76,"Marroc, el",True
+10138,0801910138,Sant Martí,la Verneda i la Pau,3321,Ucraïna,311,9.36,Ucraïna,True
+10139,0801910139,Sant Martí,la Verneda i la Pau,1732,Xina,35,2.02,Equador,False
+10140,0801910140,Sant Martí,la Verneda i la Pau,1739,Xina,172,9.89,Xina,True
+10141,0801910141,Sant Martí,la Verneda i la Pau,1154,Xina,61,5.29,Xina,True
+10142,0801910142,Sant Martí,la Verneda i la Pau,1736,Xina,77,4.44,Perú,False
+10143,0801910143,Sant Martí,la Verneda i la Pau,1837,Xina,106,5.77,Perú,False
+10234,0801910234,Sant Martí,el Clot,1746,Xina,46,2.63,Xina,True
+10235,0801910235,Sant Martí,Diagonal Mar i el Front Marítim del Poblenou,1421,Itàlia,47,3.31,Argentina,False
+10236,0801910236,Sant Martí,Diagonal Mar i el Front Marítim del Poblenou,1599,Itàlia,66,4.13,Argentina,False
+10237,0801910237,Sant Martí,Provençals del Poblenou,909,Pakistan,23,2.53,Pakistan,True
